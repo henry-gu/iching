@@ -1,0 +1,4162 @@
+{
+    "1": {
+        "name": "乾",
+        "hexagram-statement": "元亨利贞。",
+        "hexagram-image": "天行健，君子以自强不息。",
+        "fortune": "临事刚健，自强不息。",
+        "wealth": "施比受有福，不利买而利卖。",
+        "household": "积善有余庆；女子过刚宜慎重。",
+        "health": "保健有恒。",
+        "lines": [
+            {
+                "position": "初九",
+                "line-statement": "潜龙勿用。",
+                "line-image": "潜龙勿用，阳在下也。",
+                "fortune": "培养实力，等待机会。",
+                "wealth": "宜守不宜攻。",
+                "household": "娶妻小心。",
+                "health": "保养为宜。"
+            },
+            {
+                "position": "九二",
+                "line-statement": "见龙在田，利见大人。",
+                "line-image": "见龙在田，德施普也。",
+                "fortune": "得贵人之助，有发展机会。",
+                "wealth": "开始涨价，官方采购。",
+                "household": "婚姻大吉。",
+                "health": "运动健身。"
+            },
+            {
+                "position": "九三",
+                "line-statement": "君子终日乾乾，夕惕若；厉，无咎。",
+                "line-image": "终日乾乾，反复道也。",
+                "fortune": "功名未显，戒慎免咎。",
+                "wealth": "日夜防范，可脱险获利。",
+                "household": "勤俭保家；不宜攀结高亲。",
+                "health": "小心保养。"
+            },
+            {
+                "position": "九四",
+                "line-statement": "或跃在渊，无咎。",
+                "line-image": "或跃在渊，进无咎也。",
+                "fortune": "一举成名。",
+                "wealth": "物价高涨，可保无咎。",
+                "household": "有时振兴之象。",
+                "health": "继续健身。"
+            },
+            {
+                "position": "九五",
+                "line-statement": "飞龙在天，利见大人。",
+                "line-image": "飞龙在天，大人造也。",
+                "fortune": "直上云霄。",
+                "wealth": "五谷之类的贸易，物价飞升，有官府支持。",
+                "household": "富贵之家。",
+                "health": "蒙天所召，不吉。"
+            },
+            {
+                "position": "上九",
+                "line-statement": "亢龙有悔。",
+                "line-image": "亢龙有悔，盈不可久也。",
+                "fortune": "由满招损，退而自省。",
+                "wealth": "过盈则必有亏。",
+                "household": "婚嫁不利。",
+                "health": "命在旦夕。"
+            }
+        ]
+    },
+    "2": {
+        "name": "坤",
+        "hexagram-statement": "元亨，利北马之贞。君子有攸往，先迷后得主。利西南得朋，东北丧朋。安贞吉。",
+        "hexagram-image": "地势坤，君子以厚德载物。",
+        "fortune": "为人厚道，声名远传。",
+        "wealth": "满载而归。",
+        "household": "家庭安稳；婚嫁大吉。",
+        "health": "柔软运动。",
+        "lines": [
+            {
+                "position": "初六",
+                "line-statement": "履霜，坚冰至。",
+                "line-image": "履霜坚冰，阴始凝也。驯致其道，至坚冰也。",
+                "fortune": "由卑而尊，不可躁进。",
+                "wealth": "渐积可致富。",
+                "household": "阴盛不吉；婚嫁不利。",
+                "health": "阴寒之症，久则难治。"
+            },
+            {
+                "position": "六二",
+                "line-statement": "直方大，不习，无不利。",
+                "line-image": "六二之动，直以方也；不习，无不利，地道光也。",
+                "fortune": "功可成，名可就。",
+                "wealth": "获利可期。",
+                "household": "居家如意；婚嫁顺利。",
+                "health": "不药而愈。"
+            },
+            {
+                "position": "六三",
+                "line-statement": "含章可贞。或从王事，无成有终。",
+                "line-image": "含章可贞，以时发也；或从王事，知光大也。",
+                "fortune": "待时而发，可保功名。",
+                "wealth": "把握时机，必有利益。",
+                "household": "凝聚向心力。",
+                "health": "无可挽回，凶。"
+            },
+            {
+                "position": "六四",
+                "line-statement": "括囊，无咎无誉。",
+                "line-image": "括囊无咎，慎不害也。",
+                "fortune": "收敛为要，但求无过。",
+                "wealth": "落袋为安，不再投资。",
+                "household": "平安是福。",
+                "health": "谨慎保养。"
+            },
+            {
+                "position": "六五",
+                "line-statement": "黄裳，元吉。",
+                "line-image": "黄裳元吉，文在中也。",
+                "fortune": "功名大显。",
+                "wealth": "必定获利。",
+                "household": "和乐融融。",
+                "health": "病在肠胃。"
+            },
+            {
+                "position": "上六",
+                "line-statement": "龙战于野，其血玄黄。",
+                "line-image": "龙战于野，其道穷也。",
+                "fortune": "穷途末路。",
+                "wealth": "血本无归。",
+                "household": "失序不和。",
+                "health": "肝血失调，危险。"
+            }
+        ]
+    },
+    "3": {
+        "name": "屯",
+        "hexagram-statement": "元亨利贞。勿用有攸往，利建侯。",
+        "hexagram-image": "云雷电，君子以经纶。",
+        "fortune": "宜守不宜进。",
+        "wealth": "创业维艰。",
+        "household": "修缮住宅；初婚不和。",
+        "health": "保存元气。",
+        "lines": [
+            {
+                "position": "初九",
+                "line-statement": "盘桓，利居贞，利建侯。",
+                "line-image": "虽盘桓，志行正也；以贵下贱，大得民也。",
+                "fortune": "欲进不进，坚守正道。",
+                "wealth": "不利经商，可任用正人君子。",
+                "household": "安居于贵宅；婚嫁吉祥。",
+                "health": "健康无虞。"
+            },
+            {
+                "position": "六二",
+                "line-statement": "屯如邅如，乘马班如。匪寇婚媾，女子贞不字，十年乃字。",
+                "line-image": "六二之难，乘刚也；十年乃字，反常也。",
+                "fortune": "一时未成，十年可成。",
+                "wealth": "售出有困难，颇耗时日。",
+                "household": "是佳偶，但须等待。",
+                "health": "保持运动习惯。"
+            },
+            {
+                "position": "六三",
+                "line-statement": "即鹿无虞，唯入于林中。君子几，不如舍。往吝。",
+                "line-image": "即鹿无虞，以从禽也。君子舍之，往吝，穷也。",
+                "fortune": "求宝得利，殊不足取。",
+                "wealth": "恐有损失，不如舍去。",
+                "household": "不循正途求婚嫁，将有困难。",
+                "health": "不可纵欲伤身。"
+            },
+            {
+                "position": "六四",
+                "line-statement": "乘马班如，求婚媾，往吉，无不利。",
+                "line-image": "求而往，明也。",
+                "fortune": "顺势而为，大有发展。",
+                "wealth": "明见利益，应有收获。",
+                "household": "婚嫁吉祥。",
+                "health": "遵医生嘱咐。"
+            },
+            {
+                "position": "九五",
+                "line-statement": "屯其膏，小贞吉，大贞凶。",
+                "line-image": "屯其膏，施未光也。",
+                "fortune": "无人提拔，暂时无望。",
+                "wealth": "小买卖尚可获利，大买卖则凶。",
+                "household": "聚财伤和气。",
+                "health": "初病可治，久病则危。"
+            },
+            {
+                "position": "上六",
+                "line-statement": "乘马班如，泣血涟如。",
+                "line-image": "泣血涟如。何可长也？",
+                "fortune": "前无去路，保命为要。",
+                "wealth": "犹豫不决，尽失良机。",
+                "household": "家道中落。",
+                "health": "呕血之症，凶。"
+            }
+        ]
+    },
+    "4": {
+        "name": "蒙",
+        "hexagram-statement": "亨。匪我求童蒙，童蒙求我。初宣告，再三读，读则不告。利贞。",
+        "hexagram-image": "山下出泉，蒙。君子以果行育德。",
+        "fortune": "蓄积德行，出而用世。",
+        "wealth": "矿山生意，果决则吉。",
+        "household": "君子居吉；婚姻之始。",
+        "health": "驱去邪热，可保平安。",
+        "lines": [
+            {
+                "position": "初六",
+                "line-statement": "发蒙，利用刑人，用说桎梏。以往，吝。",
+                "line-image": "利用刑人，以正法也。",
+                "fortune": "求荣反辱，收敛自己。",
+                "wealth": "避免兴讼，得理即止。",
+                "household": "谨慎持家；可能罢婚。",
+                "health": "恐有外伤。"
+            },
+            {
+                "position": "九二",
+                "line-statement": "包蒙，吉。纳妇吉。子克家。",
+                "line-image": "子克家，刚柔接也。",
+                "fortune": "有财有福，子可继业。",
+                "wealth": "广纳财物，售至外地。",
+                "household": "妻贤子孝，可振家业。",
+                "health": "柔软体操。"
+            },
+            {
+                "position": "六三",
+                "line-statement": "勿用取女，见金夫，不有躬。无仗利。",
+                "line-image": "勿用取女，行不顺也。",
+                "fortune": "见财忘义，声名破败。",
+                "wealth": "小则破财，大则伤身。",
+                "household": "妻强夫弱，恐有不安；不宜婚嫁。",
+                "health": "小心饮食。"
+            },
+            {
+                "position": "六四",
+                "line-statement": "困蒙，吝。",
+                "line-image": "困蒙之吝，独远实也。",
+                "fortune": "远水近火，无济于事。",
+                "wealth": "缺乏资本，难免穷困。",
+                "household": "地处偏僻，生活困苦。",
+                "health": "体质虚弱，阴寒之症。"
+            },
+            {
+                "position": "六五",
+                "line-statement": "童蒙，吉。",
+                "line-image": "童蒙之吉，顺以巽也。",
+                "fortune": "功名未成，得良师则吉。",
+                "wealth": "无法独立，须靠人经营。",
+                "household": "幼年定亲。",
+                "health": "听人指导锻炼。"
+            },
+            {
+                "position": "上九",
+                "line-statement": "击蒙。不利为寇，利御寇。",
+                "line-image": "利用御寇，上下顺也。",
+                "fortune": "宜守不宜攻，与人和睦。",
+                "wealth": "顺取为宜，买卖相洽。",
+                "household": "妇道贵顺，家道和平。",
+                "health": "保养为宜。"
+            }
+        ]
+    },
+    "5": {
+        "name": "需",
+        "hexagram-statement": "有孚，光亨，贞吉。利涉大川。",
+        "hexagram-image": "云上于天，需。君子以饮食宴乐。",
+        "fortune": "时机尚未成熟，耐心等待。",
+        "wealth": "资本未集，无法开张。",
+        "household": "平安是福。",
+        "health": "调节饮食，健康有望。",
+        "lines": [
+            {
+                "position": "初九",
+                "line-statement": "需于郊，利用恒，无咎。",
+                "line-image": "需于郊，不犯难行也；利用恒，无咎，未失常也。",
+                "fortune": "必须久待，守恒为要。",
+                "wealth": "暂勿投资，货物无损。",
+                "household": "可居郊外。",
+                "health": "幽居养病，终无大碍。"
+            },
+            {
+                "position": "九二",
+                "line-statement": "需于沙，小有言，终吉。",
+                "line-image": "需于沙，衍在中也；虽小有言，以吉终也。",
+                "fortune": "流言闲阻，最后吉祥。",
+                "wealth": "货运不通，无害商业。",
+                "household": "口舌之争。",
+                "health": "心胸宽大，自然吉祥。"
+            },
+            {
+                "position": "九三",
+                "line-statement": "需于泥，致寇至。",
+                "line-image": "需于泥，灾在外也。自我致寇，敬慎不败也。",
+                "fortune": "难期上达，谨慎自持。",
+                "wealth": "无法流通，小心受骗。",
+                "household": "婚事难成，成则怨偶。",
+                "health": "小心外伤。"
+            },
+            {
+                "position": "六四",
+                "line-statement": "需于血，出自穴。",
+                "line-image": "需于血，顺以听也。",
+                "fortune": "用尽心力才可出头。",
+                "wealth": "投资矿业，有利可图。",
+                "household": "乔迁之喜。",
+                "health": "调养气血，和顺阴阳。"
+            },
+            {
+                "position": "九五",
+                "line-statement": "需于酒食，贞吉。",
+                "line-image": "酒食贞吉，以中正也。",
+                "fortune": "功成名就，可以宴乐。",
+                "wealth": "投资饮食业，可获利。",
+                "household": "婚嫁得宜。",
+                "health": "饮食调理。"
+            },
+            {
+                "position": "上六",
+                "line-statement": "入于穴，有不速之客三人来，敬之终吉。",
+                "line-image": "不速之客，敬之终吉；虽不当位，未大失也。",
+                "fortune": "凭险自守，和解为贵。",
+                "wealth": "得价则售，不可贮藏。",
+                "household": "持家有道；少男乃吉。",
+                "health": "病况凶险，不存侥幸。"
+            }
+        ]
+    },
+    "6": {
+        "name": "讼",
+        "hexagram-statement": "有孚，室惕，中吉，终凶。利见大人，不利涉大川。",
+        "hexagram-image": "天与水违行，讼。君子以做事谋始。",
+        "fortune": "功名受阻，不宜树敌。",
+        "wealth": "开始谨慎，终可获利。",
+        "household": "君子必求淑女。",
+        "health": "预防胜于治疗。",
+        "lines": [
+            {
+                "position": "初六",
+                "line-statement": "不永所事，小有言，终吉。",
+                "line-image": "不永所事，讼不可长也；虽小有言，其辩明也。",
+                "fortune": "不会久闲，终可出名。",
+                "wealth": "及时售出，口舌无碍。",
+                "household": "有些争议，分辨明白即可。",
+                "health": "初病可愈，久病则凶。"
+            },
+            {
+                "position": "九二",
+                "line-statement": "不克讼，归而逋，其邑人三百户无眚。",
+                "line-image": "不克讼，归逋窜也；自下讼上，患至掇也。",
+                "fortune": "退而隐居，可保无害。",
+                "wealth": "小有耗损，不必多虑。",
+                "household": "不宜婚嫁。",
+                "health": "在外染病，回家调养。"
+            },
+            {
+                "position": "六三",
+                "line-statement": "食旧德，贞厉，终吉。或从王事，无成。",
+                "line-image": "食旧德，从上吉也。",
+                "fortune": "谨守旧业，求仕无成。",
+                "wealth": "固守家产，终可得利。",
+                "household": "不宜另建新居。",
+                "health": "按原医师指示为宜。"
+            },
+            {
+                "position": "九四",
+                "line-statement": "不克讼，复即命，渝安贞，吉。",
+                "line-image": "复即命，渝安贞，吉，不失也。",
+                "fortune": "转危为安。",
+                "wealth": "合作不成，反是好事。",
+                "household": "改婚不失其道。",
+                "health": "有凶险，改变生活方式则吉。"
+            },
+            {
+                "position": "九五",
+                "line-statement": "讼，元吉。",
+                "line-image": "讼，元吉，以中正也。",
+                "fortune": "以正求进，必可大显。",
+                "wealth": "公平经营，取得正财。",
+                "household": "与富贵人结婚。",
+                "health": "吐纳之术保健康。"
+            },
+            {
+                "position": "上九",
+                "line-statement": "或锡之肇带，终朝三褫之。",
+                "line-image": "以讼受服，亦不足敬也。",
+                "fortune": "患得患失，殊为不值。",
+                "wealth": "不是正财，得不偿失。",
+                "household": "不易安居。",
+                "health": "病势时好时坏，恐凶。"
+            }
+        ]
+    },
+    "7": {
+        "name": "师",
+        "hexagram-statement": "贞，丈人吉，无咎。",
+        "hexagram-image": "地中有水，师。君子以容民畜众。",
+        "fortune": "包容别人，修行待时。",
+        "wealth": "有财有库，善自珍惜。",
+        "household": "旧亲联姻，可喜可贺。",
+        "health": "腹胀之症，调气无忧。",
+        "lines": [
+            {
+                "position": "初六",
+                "line-statement": "师出以律，否臧，凶。",
+                "line-image": "师出以律，失律凶也。",
+                "fortune": "失道以求，终受其辱。",
+                "wealth": "海运业务，合义则吉。",
+                "household": "治家以法，否则必凶。",
+                "health": "寒多热少，宜早医治。"
+            },
+            {
+                "position": "九二",
+                "line-statement": "在师中，吉无咎，王三锡命。",
+                "line-image": "在师中吉，承天宠也，王三锡命，怀万邦也。",
+                "fortune": "杰出人才，大受赏识。",
+                "wealth": "谋略出众，领导获利。",
+                "household": "邻里所重；婚姻吉祥。",
+                "health": "流动血气，病即舒解。"
+            },
+            {
+                "position": "六三",
+                "line-statement": "师或舆尸，凶。",
+                "line-image": "师或舆尸，大无功也。",
+                "fortune": "无德有位，难免于凶。",
+                "wealth": "物耗财损，凶险无比。",
+                "household": "不得安宁，小心为上。",
+                "health": "可能归天。"
+            },
+            {
+                "position": "六四",
+                "line-statement": "师左次，无咎。",
+                "line-image": "左次无咎，未失常也。",
+                "fortune": "官运不济，不宜妄想。",
+                "wealth": "次级货物，尚可获利。",
+                "household": "近东，朝西南吉；入赘无咎。",
+                "health": "春生气来，疾病可愈。"
+            },
+            {
+                "position": "六五",
+                "line-statement": "田有禽，利执言，无咎。长子师师，弟子舆尸，贞凶。",
+                "line-image": "长子师师，以中行也；弟子舆尸，使不当也。",
+                "fortune": "德胜于才，否则凶险。",
+                "wealth": "老成练达，有利可图。",
+                "household": "利于长子；媒妁而成。",
+                "health": "跑步健身。"
+            },
+            {
+                "position": "上六",
+                "line-statement": "大君有命，开国承家，小人勿用。",
+                "line-image": "大君有命，以正功也；小人勿用，必乱邦也。",
+                "fortune": "论功行赏，勿做小人。",
+                "wealth": "因富致贵，须防小人。",
+                "household": "家道兴旺；贵人做媒。",
+                "health": "正常运动。"
+            }
+        ]
+    },
+    "8": {
+        "name": "比",
+        "hexagram-statement": "吉。原篮，元永贞，无咎。不宁方来，后夫凶。",
+        "hexagram-image": "地上有水，比。先王以建万国，亲诸侯。",
+        "fortune": "众人相贺，荣显之极。",
+        "wealth": "善人相扶，大发利市。",
+        "household": "百年好合。",
+        "health": "心腹水肿，宜早求治。",
+        "lines": [
+            {
+                "position": "初六",
+                "line-statement": "有孚，比之，无咎。有孚盈岳，终来有它吉。",
+                "line-image": "比之初六，有它吉也。",
+                "fortune": "诚信交往，声名日隆。",
+                "wealth": "信用卓著，利益自来。",
+                "household": "社区和睦；亲事亦谐。",
+                "health": "平安无事。"
+            },
+            {
+                "position": "六二",
+                "line-statement": "比之自内，贞吉。",
+                "line-image": "比之自内，不自失也。",
+                "fortune": "实至名归，自然吉祥。",
+                "wealth": "同心协力，获利可期。",
+                "household": "亲上加亲。",
+                "health": "心平气和，疾病可愈。"
+            },
+            {
+                "position": "六三",
+                "line-statement": "比之匪人。",
+                "line-image": "比之匪人，不亦伤乎。",
+                "fortune": "交友不正，声名破败。",
+                "wealth": "所托非人，损耗难免。",
+                "household": "戒慎嫁娶，以免遗憾。",
+                "health": "改求良医。"
+            },
+            {
+                "position": "六四",
+                "line-statement": "外比之，贞吉。",
+                "line-image": "外比于贤，以从上也。",
+                "fortune": "得人赏识，功名可期。",
+                "wealth": "货物流通，利润自来。",
+                "household": "一家和睦；外地定亲，吉。",
+                "health": "多做户外运动。"
+            },
+            {
+                "position": "九五",
+                "line-statement": "显比，王用三驱，失前禽。邑人不诚，吉。",
+                "line-image": "显比之吉，位正中也。舍逆取顺，失前禽也。邑人不诚，上使中也。",
+                "fortune": "善待别人，后仍有吉。",
+                "wealth": "不贪小利，后有盈余。",
+                "household": "和顺为宜。",
+                "health": "服药生效，不必过虑。"
+            },
+            {
+                "position": "上六",
+                "line-statement": "比之无首，凶。",
+                "line-image": "比之无首，无所终也。",
+                "fortune": "六神无主，恐有凶祸。",
+                "wealth": "白费心机，一无所获。",
+                "household": "恐丧家主；婚嫁来历不明。",
+                "health": "小心头部疾病。"
+            }
+        ]
+    },
+    "9": {
+        "name": "小畜",
+        "hexagram-statement": "亨。密云不雨，自我西郊。",
+        "hexagram-image": "风行天上，小畜。君子以懿文德。",
+        "fortune": "平平无奇，受人牵制。",
+        "wealth": "外表不错，内多耗损。",
+        "household": "小康，须防口舌；娶得淑女。",
+        "health": "风火之症；小孩吉，大人凶。",
+        "lines": [
+            {
+                "position": "初九",
+                "line-statement": "复自道，何其咎？吉。",
+                "line-image": "复自道，其义吉也。",
+                "fortune": "退守自保，无灾无难。",
+                "wealth": "守稳旧业，不宜创新。",
+                "household": "不求于外，家道自亭。",
+                "health": "安静休养，可以复原。"
+            },
+            {
+                "position": "九二",
+                "line-statement": "牵复，吉。",
+                "line-image": "牵复在中，亦不自失也。",
+                "fortune": "因人成事，获利大吉。",
+                "wealth": "创业守成，两皆为宜。",
+                "household": "兄弟和睦，家道兴隆。",
+                "health": "旧疾复发，小心调养。"
+            },
+            {
+                "position": "九三",
+                "line-statement": "舆说辐，夫妻反目。",
+                "line-image": "夫妻反目，不能正室也。",
+                "fortune": "阴盛阳衰，内外不安。",
+                "wealth": "逆向操作，可以获利。",
+                "household": "家庭不和，婚姻不利。",
+                "health": "阴阳不察，慎择良医。"
+            },
+            {
+                "position": "六四",
+                "line-statement": "有孚，血去惕出，无咎。",
+                "line-image": "有孚惕出，上合志也。",
+                "fortune": "切忌争斗，出门远避；升迁靠长官提拔。",
+                "wealth": "利西北，不利东南；邻里相助。",
+                "household": "管理得宜，否则受累。",
+                "health": "宽解治之，燥烈之药不宜。"
+            },
+            {
+                "position": "九五",
+                "line-statement": "有孚寧如，富以其邻。",
+                "line-image": "有孚寧如，不独富也。",
+                "fortune": "一时亨通，无往不利。",
+                "wealth": "百货聚积，自有大利。",
+                "household": "既富且贵，惠及邻里。",
+                "health": "手足麻痹之症。"
+            },
+            {
+                "position": "上九",
+                "line-statement": "既雨既处，尚德载。妇贞厉。月几望，君子征凶。",
+                "line-image": "既雨既处，德积载也。君子征凶，有所疑也。",
+                "fortune": "长期梦想，终可如愿。",
+                "wealth": "得利则止，切忌过贪。",
+                "household": "前困后亭。",
+                "health": "须防营养过多。"
+            }
+        ]
+    },
+    "10": {
+        "name": "履",
+        "hexagram-statement": "履虎尾，不怪人，亨。",
+        "hexagram-image": "上天下泽，履。君子以辨上下，定民志。",
+        "fortune": "依序升进，不可攀缘。",
+        "wealth": "明察货品，待时而售。",
+        "household": "门庭严整。",
+        "health": "疏通气血。",
+        "lines": [
+            {
+                "position": "初九",
+                "line-statement": "素履，往无咎。",
+                "line-image": "素履之往，独行愿也。",
+                "fortune": "等待时机，自有成就。",
+                "wealth": "守好旧业，久必获利。",
+                "household": "门庭吉祥。",
+                "health": "慢跑有益。"
+            },
+            {
+                "position": "九二",
+                "line-statement": "履道坦坦，幽人贞吉。",
+                "line-image": "幽人贞吉，中不自乱也。",
+                "fortune": "高尚其志，修身以道。",
+                "wealth": "物价稳定，稍有小利。",
+                "household": "分析财产，小心损耗。",
+                "health": "保养眼睛。"
+            },
+            {
+                "position": "六三",
+                "line-statement": "眇能视，跛能履。履虎尾，呸人，凶。武人为于大君。",
+                "line-image": "眇能视，不足以有明也。跛能履，不足以与行也。呸人之凶，位不当也。武人为于大君，志刚也。",
+                "fortune": "退守为宜，妄动则凶。",
+                "wealth": "被人欺弄，货物滞销。",
+                "household": "暗昧不明，以小凌大。",
+                "health": "保养眼睛与脚部。"
+            },
+            {
+                "position": "九四",
+                "line-statement": "履虎尾，愬愬，终吉。",
+                "line-image": "愬愬终吉，志行也。",
+                "fortune": "温和笃实，终可免祸。",
+                "wealth": "不急求售，终获利益。",
+                "household": "平稳持家。",
+                "health": "谨慎走路。"
+            },
+            {
+                "position": "九五",
+                "line-statement": "夬履，贞厉。",
+                "line-image": "夬履贞厉，位正当也。",
+                "fortune": "拨云见日，勿忘艰苦。",
+                "wealth": "和衷共济，惜售有利。",
+                "household": "居安思危，可保平安。",
+                "health": "由危转安。"
+            },
+            {
+                "position": "上九",
+                "line-statement": "视履考祥，其旋元吉。",
+                "line-image": "元吉在上，大有庆也。",
+                "fortune": "晚运亨通，福寿双全。",
+                "wealth": "往来经营，无不有利。",
+                "household": "积善之家才有余庆。",
+                "health": "天年有限。"
+            }
+        ]
+    },
+    "11": {
+        "name": "泰",
+        "hexagram-statement": "小往大来，吉亨。",
+        "hexagram-image": "天地交，泰。后以财成天地之道，辅相天地之宜，以左右民。",
+        "fortune": "一切顺利，居安思危。",
+        "wealth": "买卖均宜，买入较佳。",
+        "household": "盛但须防衰，婚嫁大吉。",
+        "health": "运动合宜。",
+        "lines": [
+            {
+                "position": "初九",
+                "line-statement": "拔茅，茹以其汇，征吉。",
+                "line-image": "拔茅征吉，志在外也。",
+                "fortune": "因人成事，逐步升迁。",
+                "wealth": "合伙有成，货财会聚。",
+                "household": "团圆平安。",
+                "health": "相约运动。"
+            },
+            {
+                "position": "九二",
+                "line-statement": "包荒，用冯河，不遐遗，朋亡，得尚于中行。",
+                "line-image": "包荒，得尚于中行，以光大也。",
+                "fortune": "功名显达，海外亦宜。",
+                "wealth": "行商有利，国际贸易。",
+                "household": "勿信仆从。",
+                "health": "疾病难治。"
+            },
+            {
+                "position": "九三",
+                "line-statement": "无平不陂，无往不复。艰贞无咎。勿恤其孚，于食有福。",
+                "line-image": "无往不复，天地际也。",
+                "fortune": "谨慎保守，逸乐亡身。",
+                "wealth": "眼前失意，后有大利。",
+                "household": "谨守先业。",
+                "health": "小孩没事，老人不吉。"
+            },
+            {
+                "position": "六四",
+                "line-statement": "翩翩不富以其邻，不成以乎。",
+                "line-image": "翩翩不富，皆失实也；不戒以乎，中心愿也。",
+                "fortune": "朋友同心，诸事可谋。",
+                "wealth": "外强中干，同业相助。",
+                "household": "亲友相助，暂时无虞。",
+                "health": "不必担心。"
+            },
+            {
+                "position": "六五",
+                "line-statement": "帝乙归妹，以社元吉。",
+                "line-image": "以祉元吉，中以行愿也。",
+                "fortune": "谦虚待人，万事皆吉。",
+                "wealth": "国际贸易，甚为有利。",
+                "household": "有贤内助；远嫁远娶。",
+                "health": "必得神佑。"
+            },
+            {
+                "position": "上六",
+                "line-statement": "城复于隍，勿用师。自邑告命，贞吝。",
+                "line-image": "城复于隍，其命乱也。",
+                "fortune": "谨慎自守，须防小人。",
+                "wealth": "小试手气，等待时机。",
+                "household": "小心守业。",
+                "health": "小心摔跤。"
+            }
+        ]
+    },
+    "12": {
+        "name": "否",
+        "hexagram-statement": "否之匪人。不利君子贞。大往小来。",
+        "hexagram-image": "天地不交，否。君子以俭德辟难，不可荣以禄。",
+        "fortune": "诸事不顺，不可妄动。",
+        "wealth": "适宜买入，后可获利。",
+        "household": "勤俭免祸；分离之象。",
+        "health": "气血不通，节制饮食。",
+        "lines": [
+            {
+                "position": "初六",
+                "line-statement": "拔茅，茹以其汇，贞吉，亨。",
+                "line-image": "拔茅贞吉，志在君也。",
+                "fortune": "合伙谋事，家有吉祥。",
+                "wealth": "新设商业，用人谨慎。",
+                "household": "亲戚同住，可以照应。",
+                "health": "传染之症，但无大碍。"
+            },
+            {
+                "position": "六二",
+                "line-statement": "包承。小人吉，大人否，享。",
+                "line-image": "大人否，亨，不乱群也。",
+                "fortune": "宽容待人，万事皆吉。",
+                "wealth": "买卖皆利，讼则上诉。",
+                "household": "老人有疾无害。",
+                "health": "修身养性。"
+            },
+            {
+                "position": "六三",
+                "line-statement": "包羞。",
+                "line-image": "包羞，位不当也。",
+                "fortune": "谨慎自守，以避羞辱。",
+                "wealth": "用人不当，暗中损耗。",
+                "household": "行为不检，家门有羞。",
+                "health": "寒中带热，远求良医。"
+            },
+            {
+                "position": "九四",
+                "line-statement": "有命无咎，畴离祉。",
+                "line-image": "有命无咎，志行也。",
+                "fortune": "好运来到，谋事可成。",
+                "wealth": "打定主意，转亏为盈。",
+                "household": "家运转吉。",
+                "health": "体质尚强。"
+            },
+            {
+                "position": "九五",
+                "line-statement": "休否，大人吉。其亡其亡，系于苞桑。",
+                "line-image": "大人之吉，位正当也。",
+                "fortune": "安不忘危，诸事皆吉。",
+                "wealth": "机会尚佳，慎选伙伴。",
+                "household": "祖业深厚。",
+                "health": "小心保养。"
+            },
+            {
+                "position": "上九",
+                "line-statement": "倾否，先否后喜。",
+                "line-image": "否终则倾，何可长也？",
+                "fortune": "亨通如意，讼事可结。",
+                "wealth": "秋冬有利，春夏不利。",
+                "household": "迁居大吉。",
+                "health": "即可病愈，须防复发。"
+            }
+        ]
+    },
+    "13": {
+        "name": "同人",
+        "hexagram-statement": "同人于野，亨。利涉大川，利君子贞。",
+        "hexagram-image": "天与火，同人。君子以类族辨物。",
+        "fortune": "朋友支持，升迁顺利。",
+        "wealth": "合资有利，可以进取。",
+        "household": "合家欢喜。",
+        "health": "燥热之症，另求良医。",
+        "lines": [
+            {
+                "position": "初九",
+                "line-statement": "同人于门，无咎。",
+                "line-image": "出门同人，又谁咎也？",
+                "fortune": "眼前平顺，外出经营。",
+                "wealth": "不宜开店，可以行商。",
+                "household": "家人和睦。",
+                "health": "避地调养，可以无碍。"
+            },
+            {
+                "position": "六二",
+                "line-statement": "同人于宗，吝。",
+                "line-image": "同人于宗，吝道也。",
+                "fortune": "相忌者多，未能顺遂。",
+                "wealth": "大宗买卖，留心出纳。",
+                "household": "长子之力，勤俭起家。",
+                "health": "魂归宗庙，未可多言。"
+            },
+            {
+                "position": "九三",
+                "line-statement": "伏戎于莽，升其高陵，三岁不兴。",
+                "line-image": "伏戎于莽，敌刚也，三岁不兴，安行也。",
+                "fortune": "潜心三年，再谋其事。",
+                "wealth": "可开山林，三年获利。",
+                "household": "须防盗贼。",
+                "health": "不良于行。"
+            },
+            {
+                "position": "九四",
+                "line-statement": "乘其墉，弗克攻，吉。",
+                "line-image": "乘其墉，义弗克也，其吉，则困而反则也。",
+                "fortune": "退守不动，反而吉祥。",
+                "wealth": "守货不售，将可获利。",
+                "household": "修缮房屋围墙。",
+                "health": "虽有凶险，终究无害。"
+            },
+            {
+                "position": "九五",
+                "line-statement": "同人，先号啕而后笑，大师兄相遇。",
+                "line-image": "同人之先，以中直也。大师相遇，言相克也。",
+                "fortune": "辛苦有成，得偿心愿。",
+                "wealth": "小有挫折，终有大利。",
+                "household": "不必惊惶，终于平安。",
+                "health": "先危后安。"
+            },
+            {
+                "position": "上九",
+                "line-statement": "同人于郊，无悔。",
+                "line-image": "同人于郊，志未得也。",
+                "fortune": "闲散之地，诸事无碍。",
+                "wealth": "郊外立业，暂时无利。",
+                "household": "平顺无灾。",
+                "health": "恐无生机。"
+            }
+        ]
+    },
+    "14": {
+        "name": "大有",
+        "hexagram-statement": "元亨。",
+        "hexagram-image": "火在天上，大有。君子以遏恶扬善，顺天休命。",
+        "fortune": "亨通无比，大放异彩。",
+        "wealth": "放手去做，财富自来。",
+        "household": "积善之家，子孙保之。",
+        "health": "虚火上升，小心诊治。",
+        "lines": [
+            {
+                "position": "初九",
+                "line-statement": "无交害，匪咎，艰则无咎。",
+                "line-image": "大有初九，无交害也。",
+                "fortune": "刻苦自勉，等待好运。",
+                "wealth": "基业初创，慎始无害。",
+                "household": "新富可喜，值得珍惜。",
+                "health": "健康无虞，讼事宜解。"
+            },
+            {
+                "position": "九二",
+                "line-statement": "大车以载，有攸往，无咎。",
+                "line-image": "大车以载，积中不败也。",
+                "fortune": "正交好运，一路顺风。",
+                "wealth": "国内国际，无不获利。",
+                "household": "可以乔迁。",
+                "health": "出外就医，讼事得胜。"
+            },
+            {
+                "position": "九三",
+                "line-statement": "公用亨于天子，小人弗克。",
+                "line-image": "公用亨于天子，小人害也。",
+                "fortune": "显荣之时，取贿必败。",
+                "wealth": "名利亚至，勿近小人。",
+                "household": "喜庆宴会，须防仆婢。",
+                "health": "饮食小心，不可争论。"
+            },
+            {
+                "position": "九四",
+                "line-statement": "匪其彭，无咎。",
+                "line-image": "匪其彭，无咎，明辨晰也。",
+                "fortune": "持盈保泰，知足不辱。",
+                "wealth": "利益已足，勿再贪求。",
+                "household": "荣美可观，满则招损。",
+                "health": "膨胀之症。"
+            },
+            {
+                "position": "六五",
+                "line-statement": "厥孚交如，威如，吉。",
+                "line-image": "厥孚交如，信以发志也；威如之吉，易而无备也。",
+                "fortune": "众人信服，晚运亨通。",
+                "wealth": "人和为贵，富有不难。",
+                "household": "一家和睦，须防盗贼。",
+                "health": "保持门面。"
+            },
+            {
+                "position": "上九",
+                "line-statement": "自天佑之，吉无不利。",
+                "line-image": "大有上吉，自天佑也。",
+                "fortune": "一路好运，事皆吉祥。",
+                "wealth": "百货畅达，自然获利。",
+                "household": "福庆满门。",
+                "health": "得神庇佑，或即归天。"
+            }
+        ]
+    },
+    "15": {
+        "name": "谦",
+        "hexagram-statement": "亨，君子有终。",
+        "hexagram-image": "地中有山，谦。君子以哀多益寡，称物平施。",
+        "fortune": "眼前平顺，步步高升。",
+        "wealth": "物价合理，利益保障。",
+        "household": "近山之居，合家平安。",
+        "health": "内郁之症，放宽心胸。",
+        "lines": [
+            {
+                "position": "初六",
+                "line-statement": "谦谦君子，用涉大川，吉。",
+                "line-image": "谦谦君子，卑以自牧也。",
+                "fortune": "不与人争，自可无难。",
+                "wealth": "投资航业，有利可图。",
+                "household": "治家以德，平安和睦。",
+                "health": "游泳健身。"
+            },
+            {
+                "position": "六二",
+                "line-statement": "鸣谦，贞吉。",
+                "line-image": "鸣谦贞吉，中心得也。",
+                "fortune": "声名传开，颇为得意。",
+                "wealth": "得人呼应，利益自来。",
+                "household": "家有恒产，亦有善名。",
+                "health": "用心过劳之症。"
+            },
+            {
+                "position": "九三",
+                "line-statement": "劳谦君子，有终，吉。",
+                "line-image": "劳谦君子，万民服也。",
+                "fortune": "劳苦有成，晚运亨通。",
+                "wealth": "基业已成，永保利益。",
+                "household": "持盈保泰，安居乐业。",
+                "health": "劳累过度，可能归天。"
+            },
+            {
+                "position": "六四",
+                "line-statement": "无不利，撝谦。",
+                "line-image": "无不利，撝谦，不违则也。",
+                "fortune": "正当好运，诸事皆吉。",
+                "wealth": "利益甚多，留些余地。",
+                "household": "谦和相处，自无不利。",
+                "health": "多多散心，自可痊愈。"
+            },
+            {
+                "position": "六五",
+                "line-statement": "不富以其邻，利用侵伐，无不利。",
+                "line-image": "利用侵伐，征不服也。",
+                "fortune": "振作自强，不可姑息。",
+                "wealth": "防人分取，更生事端。",
+                "household": "择邻而处，守望相助；近邻议婚。",
+                "health": "消热去火。"
+            },
+            {
+                "position": "上六",
+                "line-statement": "鸣谦，利用行师，征邑国。",
+                "line-image": "鸣谦，志未得也；可用行师，征邑国也。",
+                "fortune": "大运已过，心意受阻。",
+                "wealth": "有名无实，认真整顿。",
+                "household": "防范邪崇。",
+                "health": "调养心志。"
+            }
+        ]
+    },
+    "16": {
+        "name": "豫",
+        "hexagram-statement": "利建侯行师。",
+        "hexagram-image": "雷出地奋，豫。先王以作乐崇德，殷荐之上帝，以配祖考。",
+        "fortune": "春雷发动，诸事吉祥。",
+        "wealth": "新货上市，必有大利。",
+        "household": "祈神祭祖，可保平安。",
+        "health": "祷告静心。",
+        "lines": [
+            {
+                "position": "初六",
+                "line-statement": "鸣豫，凶。",
+                "line-image": "初六鸣豫，志穷凶也。",
+                "fortune": "得意忘形，致遭困境。",
+                "wealth": "初可得利，切忌过贪。",
+                "household": "怪异之惊，应防凶险。",
+                "health": "颇为不利。"
+            },
+            {
+                "position": "六二",
+                "line-statement": "介于石，不终日，贞吉。",
+                "line-image": "不终日，贞吉，以中正也。",
+                "fortune": "人品高尚，不逐浮华。",
+                "wealth": "自定其志，快速获利。",
+                "household": "严正持家，拒斥小人。",
+                "health": "新病可愈，宿疾即亡。"
+            },
+            {
+                "position": "六三",
+                "line-statement": "盱豫，悔。迟有悔。",
+                "line-image": "盱豫有悔，位不当也。",
+                "fortune": "本身不正，因而有悔。",
+                "wealth": "稍纵即逝，快速得利。",
+                "household": "速防窃盗。",
+                "health": "立即就医。"
+            },
+            {
+                "position": "九四",
+                "line-statement": "由豫，大有得，勿疑，朋盍簪。",
+                "line-image": "由豫大有得，志大行也。",
+                "fortune": "大运正行，不必担心。",
+                "wealth": "众货聚集，大有利市。",
+                "household": "得福有财。",
+                "health": "不必担心。"
+            },
+            {
+                "position": "六五",
+                "line-statement": "贞疾，恒不死。",
+                "line-image": "六五贞疾，乘刚也。恒不死，中未亡也。",
+                "fortune": "性格柔弱，难以振作。",
+                "wealth": "用人不当，致生损失。",
+                "household": "恐被侵占。",
+                "health": "带病延年。"
+            },
+            {
+                "position": "上六",
+                "line-statement": "冥豫，成有渝，无咎。",
+                "line-image": "冥豫在上，何可长也？",
+                "fortune": "冬去春来，奋发有为。",
+                "wealth": "改旧从新，将可获利。",
+                "household": "迁居改造为宜。",
+                "health": "应有转机。"
+            }
+        ]
+    },
+    "17": {
+        "name": "随",
+        "hexagram-statement": "元亨，利贞，无咎。",
+        "hexagram-image": "泽中有雷，随。君子以向晦入宴息。",
+        "fortune": "明年远行，五年方展。",
+        "wealth": "堆积存货，明春有利。",
+        "household": "防止惊惧。",
+        "health": "休养为宜；牢狱之灾。",
+        "lines": [
+            {
+                "position": "初九",
+                "line-statement": "官有渝，贞吉。出门交有功。",
+                "line-image": "官有渝，从正吉也；出门交有功，不失也。",
+                "fortune": "交运之时，利于变动。",
+                "wealth": "货物外售，可以得利。",
+                "household": "装修迁居。",
+                "health": "改变用药，远方求医。"
+            },
+            {
+                "position": "六二",
+                "line-statement": "系小子，失丈夫。",
+                "line-image": "系小子，弗兼与也。",
+                "fortune": "形势颠倒，最好谨慎。",
+                "wealth": "贪小失大，显然不利。",
+                "household": "家主受累；婚嫁不妥。",
+                "health": "顾此失彼。"
+            },
+            {
+                "position": "六三",
+                "line-statement": "系丈夫，失小子。随有求，得，利居贞。",
+                "line-image": "系丈夫，志舍下也。",
+                "fortune": "求财求名，皆为正运。",
+                "wealth": "小往大来，利益可期。",
+                "household": "积蓄有成，关心子女。",
+                "health": "大人无妨，小孩不利。"
+            },
+            {
+                "position": "九四",
+                "line-statement": "随有获，贞凶。有孚，在道以明，何咎？",
+                "line-image": "随有获，其义凶也。有孚在道，明功也。",
+                "fortune": "吉凶互见，明年吉祥。",
+                "wealth": "虽有获利，小心意外。",
+                "household": "置屋不宜。",
+                "health": "先凶后吉。"
+            },
+            {
+                "position": "九五",
+                "line-statement": "孚于嘉，吉。",
+                "line-image": "孚于嘉吉，位正中也。",
+                "fortune": "正当好运，诸事皆吉。",
+                "wealth": "货物上品，得利不少。",
+                "household": "积善之家；婚嫁可喜。",
+                "health": "无须担心。"
+            },
+            {
+                "position": "上六",
+                "line-statement": "拘系之，乃从维之；王用亨于西山。",
+                "line-image": "拘系之，上穷也。",
+                "fortune": "困难重重，难以如意。",
+                "wealth": "稳扎稳打，未能伸展。",
+                "household": "家人抱怨；嫁娶有缘。",
+                "health": "诚心祷告；可能归魂。"
+            }
+        ]
+    },
+    "18": {
+        "name": "蛊",
+        "hexagram-statement": "元亨，利涉大川。先甲三日，后甲三日。",
+        "hexagram-image": "山下有风，蛊。君子以振民育德。",
+        "fortune": "力图振作，可改旧观。",
+        "wealth": "不宜堆积，应即贩卖。",
+        "household": "整顿家风；恐有私情；生育不顺。",
+        "health": "蛊毒之症，小心咒诅。",
+        "lines": [
+            {
+                "position": "初六",
+                "line-statement": "干父之蛊，有子，考无咎。厉，终吉。",
+                "line-image": "干父之蛊，意承考也。",
+                "fortune": "克勤克俭，前途光明。",
+                "wealth": "重整旧业，可以得利。",
+                "household": "改造旧宅；婚嫁可喜。",
+                "health": "初无大碍，无子不利。"
+            },
+            {
+                "position": "九二",
+                "line-statement": "干母之蛊，不可贞。",
+                "line-image": "干母之蛊，得中道也。",
+                "fortune": "顺势而行，不可草率。",
+                "wealth": "旧债积弊，缓和处理。",
+                "household": "母系擅权，忍耐协调；可得佳妇。",
+                "health": "大人寒症，小孩补气。"
+            },
+            {
+                "position": "九三",
+                "line-statement": "干父之蛊，小有悔，无大咎。",
+                "line-image": "干父之蛊，终无咎也。",
+                "fortune": "痛改前非，仍有未来。",
+                "wealth": "重立旧业，小损大利。",
+                "household": "改造住宅。",
+                "health": "应可痊愈。"
+            },
+            {
+                "position": "六四",
+                "line-statement": "裕父之蛊，往见吝。",
+                "line-image": "裕父之蛊，往未得也。",
+                "fortune": "不可因循，否则自误。",
+                "wealth": "未能除弊，难以获利。",
+                "household": "父业难保。",
+                "health": "急救内患，以免不治。"
+            },
+            {
+                "position": "六五",
+                "line-statement": "干父之蛊，用誉。",
+                "line-image": "干父之蛊，承以德也。",
+                "fortune": "自行振作，仍可扬名。",
+                "wealth": "改善旧业，仍然有利。",
+                "household": "努力兴家；嫁娶高亲。",
+                "health": "应觅名医。"
+            },
+            {
+                "position": "上九",
+                "line-statement": "不事王侯，高尚其事。",
+                "line-image": "不事王侯，志可则也。",
+                "fortune": "以退为进，较为有利。",
+                "wealth": "不必急售，获利可期。",
+                "household": "住在高处；良缘天成。",
+                "health": "大限将至，安其天年。"
+            }
+        ]
+    },
+    "19": {
+        "name": "临",
+        "hexagram-statement": "元亨利贞。至于八月有凶。",
+        "hexagram-image": "泽上有地，临。君子以教思无穷，容保民无疆。",
+        "fortune": "活水流行，好运方来。",
+        "wealth": "经营有成，获利可期。",
+        "household": "家业正旺；两姓和合。",
+        "health": "疾病拖延，不致危险。",
+        "lines": [
+            {
+                "position": "初九",
+                "line-statement": "咸临，贞吉。",
+                "line-image": "咸临贞吉，志行正也。",
+                "fortune": "初交好运，守正大吉。",
+                "wealth": "新货推出，自然获利。",
+                "household": "吉事临门；佳偶可成。",
+                "health": "初起之病，可保治愈。"
+            },
+            {
+                "position": "九二",
+                "line-statement": "咸临，吉，无不利。",
+                "line-image": "咸临，吉无不利，未顺命也。",
+                "fortune": "贵人相助，运气正佳。",
+                "wealth": "一再经营，依然获利。",
+                "household": "福星高照；婚嫁亦吉。",
+                "health": "并无大碍；讼事未决。"
+            },
+            {
+                "position": "六三",
+                "line-statement": "甘临，无攸利。既忧之，无咎。",
+                "line-image": "甘临，位不当也。既忧之，咎不长也。",
+                "fortune": "知悔改正，后运可期。",
+                "wealth": "糖业有利，其余未必。",
+                "household": "迁徙为宜；婚姻不合。",
+                "health": "药不对症，可服苦辛。"
+            },
+            {
+                "position": "六四",
+                "line-statement": "至临，无咎。",
+                "line-image": "至临无咎，位当也。",
+                "fortune": "好运已到，有吉无凶。",
+                "wealth": "买卖得时，无往不利。",
+                "household": "家业正旺；婚嫁合宜。",
+                "health": "危险之至，但仍可愈。"
+            },
+            {
+                "position": "六五",
+                "line-statement": "知临，大君之宜，吉。",
+                "line-image": "大君之宜，行中之谓也。",
+                "fortune": "正当好运，又有人助。",
+                "wealth": "了解商情，当然有利。",
+                "household": "五福临门；宜室宜家。",
+                "health": "良医诊治，自然可愈。"
+            },
+            {
+                "position": "上六",
+                "line-statement": "敦临，吉，无咎。",
+                "line-image": "敦临之吉，志在内也。",
+                "fortune": "好运已止，忠厚无咎。",
+                "wealth": "贩卖内地，尚有利益。",
+                "household": "忠厚肃穆。",
+                "health": "培养元气，自然健康。"
+            }
+        ]
+    },
+    "20": {
+        "name": "观",
+        "hexagram-statement": "盥而不荐，有乎颞若。",
+        "hexagram-image": "风行地上，观。先王以省方观民设教。",
+        "fortune": "出外游览，不易闲居。",
+        "wealth": "贩卖洋货，须防风险。",
+        "household": "供养神佛。",
+        "health": "风湿之症，运动调养。",
+        "lines": [
+            {
+                "position": "初六",
+                "line-statement": "童观，小人无咎，君子吝。",
+                "line-image": "初六童观，小人道也。",
+                "fortune": "初运未佳，但无大碍。",
+                "wealth": "初登场面，小作即可。",
+                "household": "小心童仆；自由结亲。",
+                "health": "小孩没事，大人不利。"
+            },
+            {
+                "position": "六二",
+                "line-statement": "窥观，利女贞。",
+                "line-image": "窥观女贞，亦可丑也。",
+                "fortune": "最好退守，女性有利。",
+                "wealth": "蚕丝有利，余皆不宜。",
+                "household": "妇女主家。",
+                "health": "阴寒之症，可愈。"
+            },
+            {
+                "position": "六三",
+                "line-statement": "观我生，进退。",
+                "line-image": "观我生进退，未失道也。",
+                "fortune": "度德量力，稍安毋躁。",
+                "wealth": "随买随卖，不致有失。",
+                "household": "守住旧债。",
+                "health": "安心静养，可保平安。"
+            },
+            {
+                "position": "六四",
+                "line-statement": "观国之光，利用宾于王。",
+                "line-image": "观国之光，尚宾也。",
+                "fortune": "正当好运，名胜于利。",
+                "wealth": "国际贸易，有利有名。",
+                "household": "喜事临门。",
+                "health": "多加小心。"
+            },
+            {
+                "position": "九五",
+                "line-statement": "观我生，君子无咎。",
+                "line-image": "观我生，观民也。",
+                "fortune": "直道而行，无往不利。",
+                "wealth": "我来决定，必可得利。",
+                "household": "我来建宅。",
+                "health": "平安无碍。"
+            },
+            {
+                "position": "上九",
+                "line-statement": "观其生，君子无咎。",
+                "line-image": "观其生，志未平也。",
+                "fortune": "大运已过，自省无碍。",
+                "wealth": "买到存货，有利可图。",
+                "household": "老宅生息。",
+                "health": "来日无多。"
+            }
+        ]
+    },
+    "21": {
+        "name": "噬嗑",
+        "hexagram-statement": "亨。利用狱。",
+        "hexagram-image": "雷电噬嗑。先王以明罚敕法。",
+        "fortune": "好运初动，声名直上。",
+        "wealth": "买卖皆成，货物畅销。",
+        "household": "小心火灾；百年好合。",
+        "health": "须防郁热；失物不保。",
+        "lines": [
+            {
+                "position": "初九",
+                "line-statement": "屦校灭趾，无咎。",
+                "line-image": "屦校灭趾，不行也。",
+                "fortune": "须防小灾，慎免大患。",
+                "wealth": "谨慎交易，避开木业。",
+                "household": "兴工改造；婚嫁不宜。",
+                "health": "足病初发，宜早医治。"
+            },
+            {
+                "position": "六二",
+                "line-statement": "噬肤灭鼻，无咎。",
+                "line-image": "噬肤灭鼻，乘刚也。",
+                "fortune": "才力尚浅，须借人助。",
+                "wealth": "暂时保存，待价出手。",
+                "household": "老宅不利；婚嫁兴家。",
+                "health": "肌肤有病，小心深入。"
+            },
+            {
+                "position": "六三",
+                "line-statement": "噬腊肉，遇毒。小吝，无咎。",
+                "line-image": "遇毒，位不当也。",
+                "fortune": "气运不佳，反遭人怨。",
+                "wealth": "处置不当，反受损失。",
+                "household": "小有不安。",
+                "health": "药不对症，幸无大碍。"
+            },
+            {
+                "position": "九四",
+                "line-statement": "噬干胏，得金矢。利艰贞，吉。",
+                "line-image": "利艰贞吉，未光也。",
+                "fortune": "改旧促新，万事皆吉。",
+                "wealth": "小本大利，自然可喜。",
+                "household": "保家有道；婚嫁勤俭。",
+                "health": "难治之症，须多调养。"
+            },
+            {
+                "position": "六五",
+                "line-statement": "噬干肉，得黄金。贞厉，无咎。",
+                "line-image": "贞厉无咎，得当也。",
+                "fortune": "正当行运，无不如意。",
+                "wealth": "上品货物，自然得利。",
+                "household": "方位合宜。",
+                "health": "忌食肉类，小心调养。"
+            },
+            {
+                "position": "上九",
+                "line-statement": "何校灭耳，凶。",
+                "line-image": "何校灭耳，聪不明也。",
+                "fortune": "柔和处世，可保无虞。",
+                "wealth": "得利即止，可无大损。",
+                "household": "须防意外。",
+                "health": "眼耳之疾；保养头部。"
+            }
+        ]
+    },
+    "22": {
+        "name": "贲",
+        "hexagram-statement": "亨。小利有攸往。",
+        "hexagram-image": "山下有火，贲。君子以明庶政，无敢折狱。",
+        "fortune": "上有阻力，不可任意。",
+        "wealth": "经理精明，须防套牢。",
+        "household": "小心火灾。",
+        "health": "郁火上升，慎用寒剂。",
+        "lines": [
+            {
+                "position": "初九",
+                "line-statement": "贲其趾，舍车而徒。",
+                "line-image": "舍车而徒，义弗乘也。",
+                "fortune": "个性清高，德优于名。",
+                "wealth": "脚踏实地，虽小亦亨。",
+                "household": "勤俭起家，知足不辱。",
+                "health": "初起之病，自可痊愈。"
+            },
+            {
+                "position": "六二",
+                "line-statement": "贲其须。",
+                "line-image": "贲其须，与上兴也。",
+                "fortune": "平平淡淡，依人成事。",
+                "wealth": "配合富商，必可获利。",
+                "household": "祖上福泽；婚嫁宜待。",
+                "health": "遵照医嘱。"
+            },
+            {
+                "position": "九三",
+                "line-statement": "贲如，濡如，永贞吉。",
+                "line-image": "永贞之吉，终莫之陵也。",
+                "fortune": "名利双收，光华润泽。",
+                "wealth": "财源如水，可保基业。",
+                "household": "可以久居；百年偕老。",
+                "health": "游泳健身。"
+            },
+            {
+                "position": "六四",
+                "line-statement": "贲如，皤如，白马翰如，匪寇婚媾。",
+                "line-image": "六四当位疑也。匪寇婚媾，终无尤也。",
+                "fortune": "安分则吉，明年亨通。",
+                "wealth": "早些售出，获利了结。",
+                "household": "先有丧事，后有婚事。",
+                "health": "胸中气阻，调节上下。"
+            },
+            {
+                "position": "六五",
+                "line-statement": "贲于丘园，束帛戈戈。吝，终吉。",
+                "line-image": "六五之吉，有喜也。",
+                "fortune": "虽为正运，勤俭为宜。",
+                "wealth": "木材丝绸，皆可获利。",
+                "household": "家风勤俭；贤妇可喜。",
+                "health": "园林修养。"
+            },
+            {
+                "position": "上九",
+                "line-statement": "白贲，无咎。",
+                "line-image": "白贲无咎，上得志也。",
+                "fortune": "好运已终，恬淡自适。",
+                "wealth": "直接出售，依然有利。",
+                "household": "清白高尚。",
+                "health": "清淡解热；可能归天。"
+            }
+        ]
+    },
+    "23": {
+        "name": "剥",
+        "hexagram-statement": "不利有攸往。",
+        "hexagram-image": "山附于地，剥。上以厚下安宅。",
+        "fortune": "时运不佳，安心自守。",
+        "wealth": "出口获利，剥人之财。",
+        "household": "不离已宅，寄居可买。",
+        "health": "魂不附体，千万小心。",
+        "lines": [
+            {
+                "position": "初六",
+                "line-statement": "剥床以足，蔑贞，凶。",
+                "line-image": "剥床以足，以灭下也。",
+                "fortune": "命当剥削，防有足疾。",
+                "wealth": "底部有损，减少损失。",
+                "household": "基础不稳，防备下人。",
+                "health": "足部有伤，小心诊治。"
+            },
+            {
+                "position": "六二",
+                "line-statement": "剥床以辨，蔑贞，凶。",
+                "line-image": "剥床以辨，未有与也。",
+                "fortune": "日益低落，哑子黄莲。",
+                "wealth": "成本堆积，难以获利。",
+                "household": "宜速变迁。",
+                "health": "卧床待医，防其不起。"
+            },
+            {
+                "position": "六三",
+                "line-statement": "剥之，无咎。",
+                "line-image": "剥之无咎，失上下也。",
+                "fortune": "运虽不正，尚能自反。",
+                "wealth": "自行脱售，因而得利。",
+                "household": "旧宅改造。",
+                "health": "消除火气。"
+            },
+            {
+                "position": "六四",
+                "line-statement": "剥床以肤，凶。",
+                "line-image": "剥床以肤，切近灾也。",
+                "fortune": "显然不佳，须防受伤。",
+                "wealth": "剥耗过多，意外之祸。",
+                "household": "破败防塌。",
+                "health": "颇为凶险。"
+            },
+            {
+                "position": "六五",
+                "line-statement": "贯鱼，以宫人宠，无不利。",
+                "line-image": "以宫人宠，终无尤也。",
+                "fortune": "气运堂皇，事无不利。",
+                "wealth": "利润甚丰，海产犹佳。",
+                "household": "妇女持家。",
+                "health": "内亏之症，爱惜身体。"
+            },
+            {
+                "position": "上九",
+                "line-statement": "硕果不食，君子得舆，小人剥庐。",
+                "line-image": "君子得舆，民所载也；小人剥庐，终不可用也。",
+                "fortune": "眼前衰落，一年方起。",
+                "wealth": "卖出尚可，买入必剥。",
+                "household": "忠厚可保，刻薄无屋。",
+                "health": "饮食不进，小心调养。"
+            }
+        ]
+    },
+    "24": {
+        "name": "复",
+        "hexagram-statement": "亨。出入无疾，朋来无咎。反复其道，七日来复，利有攸往。",
+        "hexagram-image": "雷在地中，复。先王以至日闭关，商旅不行，后不省方。",
+        "fortune": "好运初来，静待发动。",
+        "wealth": "暂停售物，必可获利。",
+        "household": "待春再迁；婚嫁初春可成。",
+        "health": "有痰上火，冬令宜防。",
+        "lines": [
+            {
+                "position": "初九",
+                "line-statement": "不远复，无祇悔，元吉。",
+                "line-image": "不远之复，以修身也。",
+                "fortune": "好运渐起，一切顺利。",
+                "wealth": "赚回所损，不必懊恼。",
+                "household": "旧业复兴；婚嫁又成。",
+                "health": "静养可复。"
+            },
+            {
+                "position": "六二",
+                "line-statement": "休复，吉。",
+                "line-image": "休复之吉，以下仁也。",
+                "fortune": "择善而从，万事皆吉。",
+                "wealth": "与人共利，事业兴旺。",
+                "household": "和睦兴家。",
+                "health": "再请旧医。"
+            },
+            {
+                "position": "六三",
+                "line-statement": "频复，厉，无咎。",
+                "line-image": "频复之厉，义无咎也。",
+                "fortune": "时好时坏，自己把握。",
+                "wealth": "有盈有亏，全在自己。",
+                "household": "迁移不定。",
+                "health": "屡治屡发，虽危无害。"
+            },
+            {
+                "position": "六四",
+                "line-statement": "中行独复。",
+                "line-image": "中行独复，以从道也。",
+                "fortune": "虽想振作，力有未逮。",
+                "wealth": "谋划虽精，资本不足。",
+                "household": "女多男少；宜从前媒。",
+                "health": "宜从初治之医。"
+            },
+            {
+                "position": "六五",
+                "line-statement": "敦复，无悔。",
+                "line-image": "敦复无悔，中以自考也。",
+                "fortune": "宽厚处之，有功无悔。",
+                "wealth": "资本充足，来回获利。",
+                "household": "光大祖业。",
+                "health": "精气皆老，不必过虑。"
+            },
+            {
+                "position": "上六",
+                "line-statement": "迷复，凶。有灾眚。用行师，终有大败，以其国君凶，至于十年不克征。",
+                "line-image": "迷复之凶，反君道也。",
+                "fortune": "做事乖张，谨慎免祸。",
+                "wealth": "诸事不顺，难以复业。",
+                "household": "居者不利。",
+                "health": "难以保全。"
+            }
+        ]
+    },
+    "25": {
+        "name": "无妄",
+        "hexagram-statement": "元亨利贞。其匪正有眚，不利有攸往。",
+        "hexagram-image": "天下雷行，物与无妄。先王以茂对时，育万物。",
+        "fortune": "正当好运，诸事皆宜。",
+        "wealth": "货到财来，自然开心。",
+        "household": "屋运甚旺；门当户对。",
+        "health": "保持运动，自可消化。",
+        "lines": [
+            {
+                "position": "初九",
+                "line-statement": "无妄，往吉。",
+                "line-image": "无妄之往，得志也。",
+                "fortune": "株守不宜，出而有为。",
+                "wealth": "行商有利，坐贾不宜。",
+                "household": "迁居为宜；婚可入赘。",
+                "health": "出外就医。"
+            },
+            {
+                "position": "六二",
+                "line-statement": "不耕获，不菑畲，则利有攸往。",
+                "line-image": "不耕获，未富也。",
+                "fortune": "适得正运，意外之财。",
+                "wealth": "不谋而获，大利到手。",
+                "household": "承继家产；招赘之亲。",
+                "health": "自然痊愈。"
+            },
+            {
+                "position": "六三",
+                "line-statement": "无妄之灾。或系之牛，行人之得，邑人之灾。",
+                "line-image": "行人得牛，邑人灾也。",
+                "fortune": "尴尬之期，小心意外。",
+                "wealth": "防备别人，以免耗财。",
+                "household": "外人侵占；远人结亲。",
+                "health": "外人传染，小心防治。"
+            },
+            {
+                "position": "九四",
+                "line-statement": "可贞，无咎。",
+                "line-image": "可贞无咎，固有之也。",
+                "fortune": "气运平顺，妄动有咎。",
+                "wealth": "坚守旧业，可以获利。",
+                "household": "保持祖业。",
+                "health": "安静调养，下月可愈。"
+            },
+            {
+                "position": "九五",
+                "line-statement": "无妄之疾，勿药有喜。",
+                "line-image": "无妄之药，不可试也。",
+                "fortune": "气运正好，不必介意。",
+                "wealth": "不优物价，心平气和。",
+                "household": "防备倾倒。",
+                "health": "不必担心。"
+            },
+            {
+                "position": "上九",
+                "line-statement": "无妄，行有眚，无攸利。",
+                "line-image": "无妄之行，穷之灾也。",
+                "fortune": "好运已终，不可妄动。",
+                "wealth": "暂时静守，勿再投资。",
+                "household": "慎勿迁移。",
+                "health": "年老颐养。"
+            }
+        ]
+    },
+    "26": {
+        "name": "大畜",
+        "hexagram-statement": "利贞，不家食，吉。利涉大川。",
+        "hexagram-image": "天在山中，大畜。君子以多识前言往行，以畜其德。",
+        "fortune": "守静二年，方可展运。",
+        "wealth": "暂时株守，良机必至。",
+        "household": "家业日隆；婚姻大吉。",
+        "health": "健康有力。",
+        "lines": [
+            {
+                "position": "初九",
+                "line-statement": "有厉，利已。",
+                "line-image": "有厉利已，不犯灾也。",
+                "fortune": "采取守势，等待援兵。",
+                "wealth": "等待帮手，方可获利。",
+                "household": "屋宅忌高；夫顺妻吉。",
+                "health": "有病无虞。"
+            },
+            {
+                "position": "九二",
+                "line-statement": "舆说辐。",
+                "line-image": "舆说辐，中无尤也。",
+                "fortune": "以退为进，可保无患。",
+                "wealth": "早些脱手，减少损失。",
+                "household": "谨慎守业；贵婿大吉。",
+                "health": "腹痛难愈，但无大碍。"
+            },
+            {
+                "position": "九三",
+                "line-statement": "良马逐，利艰贞。日闲舆卫，利有攸往。",
+                "line-image": "利有攸往，上合志也。",
+                "fortune": "临事而惧，马到成功。",
+                "wealth": "买卖合宜，有利可图。",
+                "household": "勤俭兴家；男女合志。",
+                "health": "谨慎调养，可保无碍。"
+            },
+            {
+                "position": "六四",
+                "line-statement": "童牛之牿，元吉。",
+                "line-image": "六四元吉，有喜也。",
+                "fortune": "得人赏识，可以升迁。",
+                "wealth": "新货到手，蓄积有利。",
+                "household": "新居有路；少年联姻。",
+                "health": "防小儿病。"
+            },
+            {
+                "position": "六五",
+                "line-statement": "豶豕之牙，吉。",
+                "line-image": "六五之吉，有庆也。",
+                "fortune": "不可躁进，定而后动。",
+                "wealth": "得人支持，买卖有利。",
+                "household": "住屋风水；婚姻合宜。",
+                "health": "调养节制。"
+            },
+            {
+                "position": "上九",
+                "line-statement": "何天之衢，亨。",
+                "line-image": "何天之衢，道大行也。",
+                "fortune": "青云直上，可喜可贺。",
+                "wealth": "毫无阻碍，大获其利。",
+                "household": "道旁吉宅；天作之合。",
+                "health": "健康平安。"
+            }
+        ]
+    },
+    "27": {
+        "name": "颐",
+        "hexagram-statement": "贞吉。观颐，自求口实。",
+        "hexagram-image": "山下有雷，颐。君子以慎言语，节饮食。",
+        "fortune": "生机显达，谨言慎行。",
+        "wealth": "内外升降，未必流通。",
+        "household": "小心防火；贤妇从夫。",
+        "health": "上寒下热，五日乃愈。",
+        "lines": [
+            {
+                "position": "初九",
+                "line-statement": "舍尔灵龟，观我朵颐，凶。",
+                "line-image": "观我朵颐，亦不足贵也。",
+                "fortune": "舍己观人，徒慕虚名。",
+                "wealth": "经营不顺，别人获利。",
+                "household": "六神无主；婚姻不谐。",
+                "health": "饮食致病。"
+            },
+            {
+                "position": "六二",
+                "line-statement": "颠颐，拂经；于丘颐，征凶。",
+                "line-image": "六二征凶，行失类也。",
+                "fortune": "侥幸得成，终究是凶。",
+                "wealth": "不合常理，难免耗损。",
+                "household": "未得其正；妇道可议。",
+                "health": "头昏眼花，小心调养。"
+            },
+            {
+                "position": "六三",
+                "line-statement": "拂颐，贞凶。十年勿用，无攸利。",
+                "line-image": "十年勿用，道大悖也。",
+                "fortune": "无路可走，闭门思过。",
+                "wealth": "久难成事，无利可图。",
+                "household": "家宅不安；十年方婚。",
+                "health": "痼疾难治。"
+            },
+            {
+                "position": "六四",
+                "line-statement": "颠颐，吉。虎视眈眈，其欲逐逐，无咎。",
+                "line-image": "颠颐之吉，上施光也。",
+                "fortune": "养精蓄锐，可图功名。",
+                "wealth": "看清市场，买卖获利。",
+                "household": "尚可称正。",
+                "health": "少欲则安。"
+            },
+            {
+                "position": "六五",
+                "line-statement": "拂经，居贞吉，不可涉大川。",
+                "line-image": "居贞之吉，顺以从上也。",
+                "fortune": "固守为宜，急进难成。",
+                "wealth": "行商不利，可以坐贾。",
+                "household": "山居较宜；从一为吉。",
+                "health": "安居静养，劳累难治。"
+            },
+            {
+                "position": "上九",
+                "line-statement": "由颐，厉吉。利涉大川。",
+                "line-image": "由颐厉吉，大有庆也。",
+                "fortune": "谨慎努力，可以成功。",
+                "wealth": "辛苦经营，才有收获。",
+                "household": "合家平安。",
+                "health": "虽危无碍。"
+            }
+        ]
+    },
+    "28": {
+        "name": "大过",
+        "hexagram-statement": "栋桡。利有攸往，亨。",
+        "hexagram-image": "泽灭木，大过。君子以独立不惧，遁世无闷。",
+        "fortune": "收敛自省，未可求名。",
+        "wealth": "低价高涨，不易把握。",
+        "household": "防止倾斜；老少配婚。",
+        "health": "肝肾皆累，不易治好。",
+        "lines": [
+            {
+                "position": "初六",
+                "line-statement": "藉用白茅，无咎。",
+                "line-image": "藉用白茅，柔在下也。",
+                "fortune": "宽柔待人，一起成功。",
+                "wealth": "柔白之货，可以获利。",
+                "household": "环境荒芜。",
+                "health": "病体柔弱，温燥之药。"
+            },
+            {
+                "position": "九二",
+                "line-statement": "枯杨生稊，老夫得其女妻，无不利。",
+                "line-image": "老夫女妻，过以相与也。",
+                "fortune": "晚年成名，反败为胜。",
+                "wealth": "林木生意，应可获利。",
+                "household": "枯树开花；老夫少妻，得以生育。",
+                "health": "虽危得安。"
+            },
+            {
+                "position": "九三",
+                "line-statement": "栋桡，凶。",
+                "line-image": "栋桡之凶，不可以有辅也。",
+                "fortune": "刚愎自用，虽成终败。",
+                "wealth": "只靠自己，人财两失。",
+                "household": "栋折难居；婚姻不利。",
+                "health": "恐有不测。"
+            },
+            {
+                "position": "九四",
+                "line-statement": "栋隆，吉。有它吝。",
+                "line-image": "栋隆之吉，不桡乎下也。",
+                "fortune": "可担大任，勿图小事。",
+                "wealth": "木材生意，可以得利。",
+                "household": "门户宏伟。",
+                "health": "胸胀无碍。"
+            },
+            {
+                "position": "九五",
+                "line-statement": "枯杨生华，老妇得其士夫，无咎无誉。",
+                "line-image": "枯杨生华，何可久也。老妇士夫，亦可丑也。",
+                "fortune": "晚年得意，求其平顺。",
+                "wealth": "小心多情，名利皆失。",
+                "household": "闺房不正；女大男小。",
+                "health": "不好不坏。"
+            },
+            {
+                "position": "上六",
+                "line-statement": "过涉灭顶，凶，无咎。",
+                "line-image": "过涉之凶，不可咎也。",
+                "fortune": "下过苦工，赢得声名。",
+                "wealth": "出货谨慎，以免失利。",
+                "household": "小心水灾。",
+                "health": "颜面浮肿，可能难治。"
+            }
+        ]
+    },
+    "29": {
+        "name": "习坎",
+        "hexagram-statement": "有孚，维心亨。行有尚。",
+        "hexagram-image": "水洊至，习坎。君子以常德行，习教事。",
+        "fortune": "逐步升迁，随时防患。",
+        "wealth": "财如流水，商运亨通。",
+        "household": "邻居营造；亲上加亲。",
+        "health": "水泻之症，虔心祷告。",
+        "lines": [
+            {
+                "position": "初六",
+                "line-statement": "习坎，入于坎窞，凶。",
+                "line-image": "习坎入坎，失道凶也。",
+                "fortune": "侥幸求名，反而受损。",
+                "wealth": "贩卖失利，有去无回。",
+                "household": "不安之屋；婚姻小心。",
+                "health": "求医失当，情况危急。"
+            },
+            {
+                "position": "九二",
+                "line-statement": "坎有险，求小得。",
+                "line-image": "求小得，未出中也。",
+                "fortune": "小试有利，不可图大。",
+                "wealth": "小心经营，可有小利。",
+                "household": "防止河岸。",
+                "health": "医治有效，但难全好。"
+            },
+            {
+                "position": "六三",
+                "line-statement": "来之坎坎，险且枕，入于坎窞，勿用。",
+                "line-image": "来之坎坎，终无功也。",
+                "fortune": "守住困穷，以待未来。",
+                "wealth": "航行受阻，暂时守成。",
+                "household": "填满坎陷；求婚不成。",
+                "health": "不宜过劳。"
+            },
+            {
+                "position": "六四",
+                "line-statement": "樽酒簋贰，用缶，纳约自牖，终无咎。",
+                "line-image": "樽酒簋贰，刚柔际也。",
+                "fortune": "春风得意，欢宴嘉宾。",
+                "wealth": "造酒之业，颇为顺利。",
+                "household": "节俭持家；婚姻吉祥。",
+                "health": "最好祷告。"
+            },
+            {
+                "position": "九五",
+                "line-statement": "坎不盈，祗既平，无咎。",
+                "line-image": "坎不盈，中未大也。",
+                "fortune": "不可自大，功名有限。",
+                "wealth": "不谈近利，考虑长远。",
+                "household": "景观可喜；门当户对。",
+                "health": "平心静气。"
+            },
+            {
+                "position": "上六",
+                "line-statement": "系用徽纆，寘于丛棘，三岁不得，凶。",
+                "line-image": "上六失道，凶三岁也。",
+                "fortune": "意外之灾，小心牢狱。",
+                "wealth": "纺织生意，三年有成。",
+                "household": "整修家园；良缘须待三年。",
+                "health": "不易动弹，安心静养。"
+            }
+        ]
+    },
+    "30": {
+        "name": "离",
+        "hexagram-statement": "利贞，亨。畜牝牛，吉。",
+        "hexagram-image": "明两作，离。大人以继明照四方。",
+        "fortune": "努力修德，前途光明。",
+        "wealth": "与火有关，皆有所得。",
+        "household": "贵人之屋；可得继室。",
+        "health": "热病严重，小心大去。",
+        "lines": [
+            {
+                "position": "初九",
+                "line-statement": "履错然，敬之，无咎。",
+                "line-image": "履错之敬，以辟咎也。",
+                "fortune": "临事而惧，得助而成。",
+                "wealth": "暂无大利，但可无咎。",
+                "household": "大道之旁。",
+                "health": "走路小心。"
+            },
+            {
+                "position": "六二",
+                "line-statement": "黄离，元吉。",
+                "line-image": "黄离元吉，得中道也。",
+                "fortune": "文明在外，功名必显。",
+                "wealth": "利在土木，中规中矩。",
+                "household": "振起家声；可成佳偶。",
+                "health": "郁热之症。"
+            },
+            {
+                "position": "九三",
+                "line-statement": "日昃之离。不鼓缶而歌，则大耋之嗟，凶。",
+                "line-image": "日昃之离，何可久也。",
+                "fortune": "老大无成，心思涣散。",
+                "wealth": "留连夜市，必伤正业。",
+                "household": "老人不安；难望偕老。",
+                "health": "早睡早起。"
+            },
+            {
+                "position": "九四",
+                "line-statement": "突如其来如，焚如，死如，弃如。",
+                "line-image": "突如其来如，无所容也。",
+                "fortune": "为免灾祸，不如隐退。",
+                "wealth": "人财两亡，小心避开。",
+                "household": "逆子之罪；婚姻不吉。",
+                "health": "命在危局。"
+            },
+            {
+                "position": "六五",
+                "line-statement": "出涕沱若，戚嗟若，吉。",
+                "line-image": "六五之吉，离王公也。",
+                "fortune": "位高权重，慎谋能断。",
+                "wealth": "辛苦经营，公家生意。",
+                "household": "婚事主贵，先泣后笑。",
+                "health": "又哭又叹，但仍无妨。"
+            },
+            {
+                "position": "上九",
+                "line-statement": "王用出征，有嘉。折首，获匪其丑，无咎。",
+                "line-image": "王用出征，以正邦也。",
+                "fortune": "与人为善，必受重用。",
+                "wealth": "上等货品，才可获利。",
+                "household": "旅行在外。",
+                "health": "可能归天。"
+            }
+        ]
+    },
+    "31": {
+        "name": "咸",
+        "hexagram-statement": "亨，利贞。取女吉。",
+        "hexagram-image": "山上有泽，咸。君子以虚受人。",
+        "fortune": "谦虚待人，可保功名。",
+        "wealth": "转运贩卖，必可图利。",
+        "household": "知其所止；两姓和好。",
+        "health": "虚弱宜补。",
+        "lines": [
+            {
+                "position": "初六",
+                "line-statement": "咸其拇。",
+                "line-image": "咸其拇，志在外也。",
+                "fortune": "捷足先登，一举成名。",
+                "wealth": "货物已办，尚未发行。",
+                "household": "迁居外地；结亲之始。",
+                "health": "足疾医治。"
+            },
+            {
+                "position": "六二",
+                "line-statement": "咸其腓，凶，居吉。",
+                "line-image": "虽凶居吉，顺不害也。",
+                "fortune": "退守为要，依人成事。",
+                "wealth": "不宜行商，可以坐贾。",
+                "household": "婚事有变，顺守则吉。",
+                "health": "无法步行。"
+            },
+            {
+                "position": "九三",
+                "line-statement": "咸其股，执其随，往吝。",
+                "line-image": "咸其股，亦不处也。志在随人，所执下也。",
+                "fortune": "最好退守，声名不彰。",
+                "wealth": "合资困难，主事不力。",
+                "household": "随人他迁不宜；所适非佳偶。",
+                "health": "勿陷情欲。"
+            },
+            {
+                "position": "九四",
+                "line-statement": "贞吉悔亡，憧憧往来，朋从尔思。",
+                "line-image": "贞吉悔亡，未感害也。憧憧往来，未光大也。",
+                "fortune": "功名显达，不正则恶。",
+                "wealth": "见利忘义，争夺不休。",
+                "household": "谨慎交际；须防不贞。",
+                "health": "心神恍惚，最好静养。"
+            },
+            {
+                "position": "九五",
+                "line-statement": "咸其脢，无悔。",
+                "line-image": "咸其脢，志未也。",
+                "fortune": "所求未成，稍待时日。",
+                "wealth": "已有感应，不必担心。",
+                "household": "可保平安。",
+                "health": "有病将愈，且可增寿。"
+            },
+            {
+                "position": "上六",
+                "line-statement": "咸其辅、颊、舌。",
+                "line-image": "咸其辅颊舌，滕口说也。",
+                "fortune": "口才过人，心存正直。",
+                "wealth": "口舌之祸，不可不慎。",
+                "household": "口角之争；媒人夸张。",
+                "health": "胡言乱语，祷之求安。"
+            }
+        ]
+    },
+    "32": {
+        "name": "恒",
+        "hexagram-statement": "亨，无咎，利贞。利有攸往。",
+        "hexagram-image": "雷风恒。君子以立不易方。",
+        "fortune": "努力耕耘，不可躁进。",
+        "wealth": "贸易之地，不可更改。",
+        "household": "方向不改；百年好合。",
+        "health": "气喘有痰，仍服旧方。",
+        "lines": [
+            {
+                "position": "初六",
+                "line-statement": "浚恒，贞凶，无攸利。",
+                "line-image": "浚恒之凶，始求深也。",
+                "fortune": "安分知足，求荣反辱。",
+                "wealth": "得利即售，勿贪高价。",
+                "household": "华丽难久；勿求攀结。",
+                "health": "运动伤害，操之过急。"
+            },
+            {
+                "position": "九二",
+                "line-statement": "悔亡。",
+                "line-image": "九二悔亡，能久中也。",
+                "fortune": "稳住阵脚，可以免祸。",
+                "wealth": "苦撑待变，将可回本。",
+                "household": "位置不利，须待十年。",
+                "health": "尚称平顺。"
+            },
+            {
+                "position": "九三",
+                "line-statement": "不恒其德，或承之羞，贞吝。",
+                "line-image": "不恒其德，无所容也。",
+                "fortune": "三心二意，如何成功。",
+                "wealth": "没有恒业，难以获利。",
+                "household": "不利久居；难以偕老。",
+                "health": "运动无恒，如何健康。"
+            },
+            {
+                "position": "九四",
+                "line-statement": "田无禽。",
+                "line-image": "久非其位，安得禽也？",
+                "fortune": "不得正位，徒劳无功。",
+                "wealth": "地方不对，如何有利。",
+                "household": "方位不利；配偶不和。",
+                "health": "服药谨慎。"
+            },
+            {
+                "position": "六五",
+                "line-statement": "恒其德，贞。妇人吉，夫子凶。",
+                "line-image": "妇人贞吉，从一而终也。夫子制义，从妇凶也。",
+                "fortune": "迷恋感情，因小失大。",
+                "wealth": "只见小利，如何致富。",
+                "household": "女强男弱；女占喜，男占凶。",
+                "health": "男女异命。"
+            },
+            {
+                "position": "上六",
+                "line-statement": "振恒，凶。",
+                "line-image": "振恒在上，大无功也。",
+                "fortune": "功名已尽，不可妄动。",
+                "wealth": "不愿结算，无利可言。",
+                "household": "旧宅不改；再娶必凶。",
+                "health": "小心保养。"
+            }
+        ]
+    },
+    "33": {
+        "name": "遁",
+        "hexagram-statement": "亨。小利贞。",
+        "hexagram-image": "天下有山，遁。君子以远小人，不恶而严。",
+        "fortune": "最好退隐，君子有吉。",
+        "wealth": "物价涨跌，相去甚远。",
+        "household": "须防作祟；婚姻不宜。",
+        "health": "避居吉地。",
+        "lines": [
+            {
+                "position": "初六",
+                "line-statement": "遁尾，厉。勿用有攸往。",
+                "line-image": "遁尾之厉，不往何灾也？",
+                "fortune": "深藏不露，不会有难。",
+                "wealth": "全部出手，可以免灾。",
+                "household": "早迁为宜；婚姻不合。",
+                "health": "走路小心。"
+            },
+            {
+                "position": "六二",
+                "line-statement": "执之用黄牛之革，莫之胜说。",
+                "line-image": "执用黄牛，固志也。",
+                "fortune": "虽有才华，功名难望。",
+                "wealth": "守住本金，脱售不及。",
+                "household": "迁移有利；退婚不易。",
+                "health": "运动有恒。"
+            },
+            {
+                "position": "九三",
+                "line-statement": "系遁，有疾厉。畜臣妾，吉。",
+                "line-image": "系遁之厉，有疾惫也；畜臣妾吉，不可大事也。",
+                "fortune": "急流勇退，可保无害。",
+                "wealth": "当售即售，久留必损。",
+                "household": "急速迁移；娶妻不利。",
+                "health": "纵欲伤身。"
+            },
+            {
+                "position": "九四",
+                "line-statement": "好遁，君子吉，小人否。",
+                "line-image": "君子好遁，小人否也。",
+                "fortune": "君子正名，小人盗名。",
+                "wealth": "出货得利，不必迟疑。",
+                "household": "隐居为宜；离婚之忧。",
+                "health": "大人可治，小孩危险。"
+            },
+            {
+                "position": "九五",
+                "line-statement": "嘉遁，贞吉。",
+                "line-image": "嘉遁贞吉，以正志也。",
+                "fortune": "功成身退，值得嘉许。",
+                "wealth": "应变得宜，仍可获利。",
+                "household": "高风可尚；志同为婚。",
+                "health": "避开阴邪。"
+            },
+            {
+                "position": "上九",
+                "line-statement": "肥遁，无不利。",
+                "line-image": "肥遁无不利，无所疑也。",
+                "fortune": "乐天知命，安享天年。",
+                "wealth": "人弃我取，退可得利。",
+                "household": "利于求财；私奔之虞。",
+                "health": "过胖虚脱。"
+            }
+        ]
+    },
+    "34": {
+        "name": "大壮",
+        "hexagram-statement": "利贞。",
+        "hexagram-image": "雷在天上，大壮。君子以非礼弗履。",
+        "fortune": "成名不难，不可骄傲。",
+        "wealth": "得价即售，不可过贪。",
+        "household": "小心防火；相敬如宾。",
+        "health": "保养脚部。",
+        "lines": [
+            {
+                "position": "初九",
+                "line-statement": "壮于趾，征凶，有孚。",
+                "line-image": "壮于趾，其孚穷也。",
+                "fortune": "有勇无谋，功名必卑。",
+                "wealth": "不能慎思，必遭损失。",
+                "household": "不可迁移；防女足疾。",
+                "health": "慎择良医。"
+            },
+            {
+                "position": "九二",
+                "line-statement": "贞吉。",
+                "line-image": "九二贞吉，以中也。",
+                "fortune": "中庸处世，受到肯定。",
+                "wealth": "货价合宜，自然获利。",
+                "household": "地位适中；婚姻吉祥。",
+                "health": "滋补得宜。"
+            },
+            {
+                "position": "九三",
+                "line-statement": "小人用壮，君子用罔，贞厉。羝羊触藩，赢其角。",
+                "line-image": "小人用壮，君子罔也。",
+                "fortune": "临事而惧，谦退受益。",
+                "wealth": "不必垄断，否则大耗。",
+                "household": "过高易震；夫妻反目。",
+                "health": "血气过刚，防有不测。"
+            },
+            {
+                "position": "九四",
+                "line-statement": "贞吉悔亡，藩决不赢，壮于大舆之輹。",
+                "line-image": "藩决不赢，尚往也。",
+                "fortune": "前途无阻，功名亦显。",
+                "wealth": "满载而归，何乐不为。",
+                "household": "赶快整修；不是佳偶。",
+                "health": "恐有不测。"
+            },
+            {
+                "position": "六五",
+                "line-statement": "丧羊于易，无悔。",
+                "line-image": "丧羊于易，位不当也。",
+                "fortune": "亡羊补牢，晚年有望。",
+                "wealth": "恐有小失，尚无大碍。",
+                "household": "不宜畜牧；婚礼不成。",
+                "health": "不吉之象。"
+            },
+            {
+                "position": "上六",
+                "line-statement": "羝羊触藩，不能退，不能遂，无攸利。艰则吉。",
+                "line-image": "不能退，不能遂，不详也；艰则吉，咎不长也。",
+                "fortune": "早些退休，以免后悔。",
+                "wealth": "原想发财，难以保本。",
+                "household": "艰难自守；先苦后乐。",
+                "health": "进退两难。"
+            }
+        ]
+    },
+    "35": {
+        "name": "晋",
+        "hexagram-statement": "康侯用锡马蕃庶，昼日三接。",
+        "hexagram-image": "明出地上，晋。君子以自昭明德。",
+        "fortune": "好运新来，步步高升。",
+        "wealth": "光亮之业，最有利润。",
+        "household": "阳光之屋。",
+        "health": "自知之明。",
+        "lines": [
+            {
+                "position": "初六",
+                "line-statement": "晋如，摧如，贞吉。罔孚，裕，无咎。",
+                "line-image": "晋如摧如，独行正也。裕无咎，未受命也。",
+                "fortune": "耐心等待，不必急进。",
+                "wealth": "稍待时日，可获大利。",
+                "household": "吉屋可居；婚姻缓成。",
+                "health": "宽心解怀。"
+            },
+            {
+                "position": "六二",
+                "line-statement": "晋如，愁如，贞吉。受兹介福，于其王母。",
+                "line-image": "受兹介福，以中正也。",
+                "fortune": "所求多阻，守正必享。",
+                "wealth": "守住低潮，自然受福。",
+                "household": "迁居与老人同住；婚姻稍待。",
+                "health": "多听老人言。"
+            },
+            {
+                "position": "六三",
+                "line-statement": "众允，悔亡。",
+                "line-image": "众允之志，上行也。",
+                "fortune": "众人悦服，自无懊恼。",
+                "wealth": "双方和睦，买卖皆利。",
+                "household": "气氛和谐；两性融洽。",
+                "health": "团体运动；讼事调解。"
+            },
+            {
+                "position": "九四",
+                "line-statement": "晋如鼫鼠，贞厉。",
+                "line-image": "鼫鼠贞厉，位不当也。",
+                "fortune": "守正为宜，要诈必凶。",
+                "wealth": "贪财必败，见好就收。",
+                "household": "耗失过多；婚姻不正。",
+                "health": "疥疮或呕血，皆危。"
+            },
+            {
+                "position": "六五",
+                "line-statement": "悔亡，失得勿恤，往吉，无不利。",
+                "line-image": "失得勿恤，往有庆也。",
+                "fortune": "灾去福来，无意得之。",
+                "wealth": "前有小失，今可大得。",
+                "household": "屋运转好；婚姻吉祥。",
+                "health": "已无大碍。"
+            },
+            {
+                "position": "上九",
+                "line-statement": "晋其角，维用伐邑。厉吉无咎，贞吝。",
+                "line-image": "维用伐邑，道未光也。",
+                "fortune": "好运将终，防有事故。",
+                "wealth": "同业纷争，幸可无咎。",
+                "household": "邻里不安；始争终和。",
+                "health": "保养头部；罢讼为吉。"
+            }
+        ]
+    },
+    "36": {
+        "name": "明夷",
+        "hexagram-statement": "利艰贞。",
+        "hexagram-image": "明入地中，明夷。君子以莅众用晦而明。",
+        "fortune": "明哲保身，以避灾厄。",
+        "wealth": "明无利润，暗中分红。",
+        "household": "父子分居为宜；不是明媒正娶。",
+        "health": "肝大郁积，注意保养。",
+        "lines": [
+            {
+                "position": "初九",
+                "line-statement": "明夷于飞，垂其翼。君子于行，三日不食。有攸往，主人有言。",
+                "line-image": "君子于行，义不食也。",
+                "fortune": "未能腾达，善自保全。",
+                "wealth": "资本有损，主人烦言。",
+                "household": "最好迁居；婚姻不谐。",
+                "health": "食道有疾，或病在手。"
+            },
+            {
+                "position": "六二",
+                "line-statement": "明夷，夷于左股，用拯马壮，吉。",
+                "line-image": "六二之吉，顺以则也。",
+                "fortune": "贵人相助，幸免于难。",
+                "wealth": "策划不当，难免损失。",
+                "household": "修缮完整；妇有足疾。",
+                "health": "左足受伤。"
+            },
+            {
+                "position": "九三",
+                "line-statement": "明夷于南狩，得其大首，不可疾，贞。",
+                "line-image": "南狩之志，乃大得也。",
+                "fortune": "退守南方，可以得志。",
+                "wealth": "耐心经营，终见光明。",
+                "household": "乡里富家；得其佳偶。",
+                "health": "南方休养较宜。"
+            },
+            {
+                "position": "六四",
+                "line-statement": "入于左腹，获明夷之心，于出门庭。",
+                "line-image": "入于左腹，获心意也。",
+                "fortune": "出明入暗，出门为宜。",
+                "wealth": "外出经商，称心致富。",
+                "household": "路有阻碍；妇已有孕。",
+                "health": "心腹之症，出门求医。"
+            },
+            {
+                "position": "六五",
+                "line-statement": "箕子之明夷，利贞。",
+                "line-image": "箕子之贞，明不可息也。",
+                "fortune": "君子固穷，未来通达。",
+                "wealth": "历经艰难，方可获利。",
+                "household": "亲族失和；罢婚为宜。",
+                "health": "精神症状。"
+            },
+            {
+                "position": "上六",
+                "line-statement": "不明，晦。初登于天，后入于地。",
+                "line-image": "初登于天，照四国也；后入于地，失则也。",
+                "fortune": "先好后坏，收敛为宜。",
+                "wealth": "货价宜平，才有信用。",
+                "household": "地势太低；先富后贫。",
+                "health": "上火下泄，殊为难治。"
+            }
+        ]
+    },
+    "37": {
+        "name": "家人",
+        "hexagram-statement": "利女贞。",
+        "hexagram-image": "风自火出，家人。君子以言有物而行有恒。",
+        "fortune": "旺运当头，言行小心。",
+        "wealth": "囤积货品，后有高价。",
+        "household": "小心火灾；亲上加亲。",
+        "health": "痰多气喘，难以根治。",
+        "lines": [
+            {
+                "position": "初九",
+                "line-statement": "闲有家，悔亡。",
+                "line-image": "闲有家，志未变也。",
+                "fortune": "好运初来，自我检点。",
+                "wealth": "初做生意，严守商规。",
+                "household": "有规有矩；清白之家。",
+                "health": "有病就治，一拖难医。"
+            },
+            {
+                "position": "六二",
+                "line-statement": "无攸遂，在中馈。贞吉。",
+                "line-image": "六二之吉，顺以巽也。",
+                "fortune": "因人成事，尚可如意。",
+                "wealth": "贩运粮食，可以获利。",
+                "household": "妇人当家。",
+                "health": "胃口尚好，可以无碍。"
+            },
+            {
+                "position": "九三",
+                "line-statement": "家人嗃嗃，悔厉，吉；妇子嘻嘻，终吝。",
+                "line-image": "家人嗃嗃，未失也；妇子嘻嘻，失家节也。",
+                "fortune": "刻苦有成，逸乐则废。",
+                "wealth": "内外皆齐，尚可自保。",
+                "household": "家规严肃；两姓相从。",
+                "health": "凉剂解厄。"
+            },
+            {
+                "position": "六四",
+                "line-statement": "富家，大吉。",
+                "line-image": "富家大吉，顺在位也。",
+                "fortune": "发财保家，正当好运。",
+                "wealth": "利市三倍，其富可知。",
+                "household": "富豪之家。",
+                "health": "过于肥胖，减之即愈。"
+            },
+            {
+                "position": "九五",
+                "line-statement": "王假有家，勿恤，吉。",
+                "line-image": "王假有家，交相爱也。",
+                "fortune": "人心感通，自然吉祥。",
+                "wealth": "奉公营商，利润可保。",
+                "household": "高门大宅；嫁入豪门。",
+                "health": "肝火过旺，调养心气。"
+            },
+            {
+                "position": "上九",
+                "line-statement": "有孚威如，终吉。",
+                "line-image": "威如之吉，反身之谓也。",
+                "fortune": "万物皆吉，好运将尽。",
+                "wealth": "商道之正，有利有名。",
+                "household": "一乡之望；两姓和睦。",
+                "health": "运动健身。"
+            }
+        ]
+    },
+    "38": {
+        "name": "睽",
+        "hexagram-statement": "小事吉。",
+        "hexagram-image": "上火下泽，睽。君子以同而异。",
+        "fortune": "上下不通，以正处之。",
+        "wealth": "人弃我取，尚有小利。",
+        "household": "迁避为宜；择而娶之。",
+        "health": "上火下湿，实在难治。",
+        "lines": [
+            {
+                "position": "初九",
+                "line-statement": "悔亡，丧马勿逐，自复。见恶人，无咎。",
+                "line-image": "见恶人，以辟咎也。",
+                "fortune": "好运初至，顺其自然。",
+                "wealth": "不必多虑，后必大亨。",
+                "household": "平顺无咎；耐心等待。",
+                "health": "没有大碍。"
+            },
+            {
+                "position": "九二",
+                "line-statement": "遇主于巷，无咎。",
+                "line-image": "遇主于巷，未失道也。",
+                "fortune": "风云际会，勇往直前。",
+                "wealth": "遇到财主，共同经营。",
+                "household": "贵人来访；小心私情。",
+                "health": "得遇良医。"
+            },
+            {
+                "position": "六三",
+                "line-statement": "见舆曳，其牛掣。其人天且劓，无初有终。",
+                "line-image": "见舆曳，位不当也；无初有终，遇刚也。",
+                "fortune": "恐有刑伤，苦撑三年。",
+                "wealth": "人和不易，无利可图。",
+                "household": "朝西为宜；先疑后释。",
+                "health": "面上有疮，久后自愈。"
+            },
+            {
+                "position": "九四",
+                "line-statement": "睽孤，遇元夫。交孚，厉无咎。",
+                "line-image": "交孚无咎，志行也。",
+                "fortune": "孤僻个性，朋友相助。",
+                "wealth": "进退两难，旧友帮忙。",
+                "household": "四周荒凉。",
+                "health": "目疾求医。"
+            },
+            {
+                "position": "六五",
+                "line-statement": "悔亡，厥宗噬肤，往何咎？",
+                "line-image": "厥宗噬肤，往有庆也。",
+                "fortune": "同宗相助，可以放心。",
+                "wealth": "须防合伙，自己端正。",
+                "household": "旧屋可居；亲上加亲。",
+                "health": "皮肤毛病，不难治好。"
+            },
+            {
+                "position": "上九",
+                "line-statement": "睽孤，见豕负涂，载鬼一车。先张之弧，后说之弧。匪寇婚媾，往遇雨则吉。",
+                "line-image": "遇雨之吉，群疑亡也。",
+                "fortune": "运转之时，正心诚意。",
+                "wealth": "秋雨之后，方可获利。",
+                "household": "防有作祟；婚姻终和。",
+                "health": "因疑成病，解疑无碍。"
+            }
+        ]
+    },
+    "39": {
+        "name": "蹇",
+        "hexagram-statement": "利西南，不利东北。利见大人，贞吉。",
+        "hexagram-image": "山上有水，蹇。君子以反身修德。",
+        "fortune": "处于艰困，更加奋勉。",
+        "wealth": "财不流通，难以得利。",
+        "household": "防水冲损；婚姻有悔。",
+        "health": "足部有疾，小心保养。",
+        "lines": [
+            {
+                "position": "初六",
+                "line-statement": "往蹇来誉。",
+                "line-image": "往蹇来誉，宜待也。",
+                "fortune": "暂时退守，以待好运。",
+                "wealth": "不可冒险，守本为宜。",
+                "household": "迁居不利；婚姻宜待。",
+                "health": "有病初起，退而自养。"
+            },
+            {
+                "position": "六二",
+                "line-statement": "王臣蹇蹇，匪躬之故。",
+                "line-image": "王臣蹇蹇，终无尤也。",
+                "fortune": "劳碌不已，避开险难。",
+                "wealth": "中途受阻，人财两失。",
+                "household": "方向不利；夫恐有难。",
+                "health": "过劳之厄。"
+            },
+            {
+                "position": "九三",
+                "line-statement": "往蹇来反。",
+                "line-image": "往蹇来反，内喜之也。",
+                "fortune": "前进不易，且先退守。",
+                "wealth": "货物不畅，转销内地。",
+                "household": "团聚之喜；重逢有缘。",
+                "health": "多加保养。"
+            },
+            {
+                "position": "六四",
+                "line-statement": "往蹇来连。",
+                "line-image": "往蹇来连，当位实也。",
+                "fortune": "同心协力，可以过关。",
+                "wealth": "客人皆来，当然有利。",
+                "household": "比邻而居；亲上加亲。",
+                "health": "久病缠身，一时难愈。"
+            },
+            {
+                "position": "九五",
+                "line-statement": "大蹇，朋来。",
+                "line-image": "大蹇朋来，以中节也。",
+                "fortune": "转危为安，另图发展。",
+                "wealth": "货物太多，不易脱手。",
+                "household": "不宜居家。",
+                "health": "众医会诊，才可治好。"
+            },
+            {
+                "position": "上六",
+                "line-statement": "往蹇来硕，吉。利见大人。",
+                "line-image": "往蹇来硕，志在内也；利见大人，以从贵也。",
+                "fortune": "大运将至，名利皆实。",
+                "wealth": "货价高涨，保本获利。",
+                "household": "贵人相助；婚姻主贵。",
+                "health": "良医出手。"
+            }
+        ]
+    },
+    "40": {
+        "name": "解",
+        "hexagram-statement": "利西南。无所往，其来复吉。有攸往，夙吉。",
+        "hexagram-image": "雷雨作，解。君子以赦过宥罪。",
+        "fortune": "灾难已解，声名大起。",
+        "wealth": "天时地利，人和为贵。",
+        "household": "祈祷解厄；婚姻吉祥。",
+        "health": "药到病除。",
+        "lines": [
+            {
+                "position": "初六",
+                "line-statement": "无咎。",
+                "line-image": "刚柔之际，义无咎也。",
+                "fortune": "困难初解，不可妄动。",
+                "wealth": "没有损失，即是幸事。",
+                "household": "平安度日。",
+                "health": "一切无恙。"
+            },
+            {
+                "position": "九二",
+                "line-statement": "田获三狐，得黄矢，贞吉。",
+                "line-image": "九二贞吉，得中道也。",
+                "fortune": "避邪归正，功名有望。",
+                "wealth": "努力经营，可得厚利。",
+                "household": "防范作祟；得到正室。",
+                "health": "防有邪念邪病。"
+            },
+            {
+                "position": "六三",
+                "line-statement": "负且乘，致寇至，贞吝。",
+                "line-image": "负且乘，亦可丑也；自我致戎，又谁咎也。",
+                "fortune": "素行不端，自取其辱。",
+                "wealth": "小心防盗，以免损失。",
+                "household": "窃盗难防；富而不仁。",
+                "health": "乱服成药，自找麻烦。"
+            },
+            {
+                "position": "九四",
+                "line-statement": "解而拇，朋至斯孚。",
+                "line-image": "解而拇，未当位也。",
+                "fortune": "因人成事，才有机会。",
+                "wealth": "获利不多，朋友交心。",
+                "household": "不易安居；有力媒人。",
+                "health": "慢跑健身。"
+            },
+            {
+                "position": "六五",
+                "line-statement": "君子维有解，吉，有孚于小人。",
+                "line-image": "君子有解，小人退也。",
+                "fortune": "正运亨通，君子有利。",
+                "wealth": "自然作去，就有利润。",
+                "household": "福宅可居；婚姻吉祥。",
+                "health": "恢复正气。"
+            },
+            {
+                "position": "上六",
+                "line-statement": "公用射隼于高墉之上，获之无不利。",
+                "line-image": "公用射隼，以解悖也。",
+                "fortune": "运途顺利，须防小寇。",
+                "wealth": "谨慎防范，有利无损。",
+                "household": "防备窃盗。",
+                "health": "户外运动。"
+            }
+        ]
+    },
+    "41": {
+        "name": "损",
+        "hexagram-statement": "有孚，元吉，无咎，可贞。利有攸往。曷之用？二簋可用享。",
+        "hexagram-image": "山下有泽，损。君子以惩忿窒欲。",
+        "fortune": "心平气和，才有发展。",
+        "wealth": "和气生财，损己利人。",
+        "household": "地势宜平；夫妇得正。",
+        "health": "修身养性。",
+        "lines": [
+            {
+                "position": "初九",
+                "line-statement": "已事遄往，无咎。酌损之。",
+                "line-image": "已事遄往，尚合志也。",
+                "fortune": "加紧努力，或仍有望。",
+                "wealth": "判断准确，自有利益。",
+                "household": "早些迁移；即日迎娶。",
+                "health": "立即运动。"
+            },
+            {
+                "position": "九二",
+                "line-statement": "利贞，征凶。弗损，益之。",
+                "line-image": "九二利贞，中以为志也。",
+                "fortune": "中庸处世，自有好运。",
+                "wealth": "货物合宜，应可获利。",
+                "household": "守之则吉；门当户对。",
+                "health": "平常状态。"
+            },
+            {
+                "position": "六三",
+                "line-statement": "三人行则损一人；一人行则得其友。",
+                "line-image": "一人行，三则疑也。",
+                "fortune": "双月有利，不可贪多。",
+                "wealth": "一人独资，不会损失。",
+                "household": "一家二丁；得偶为吉。",
+                "health": "寡欲修身。"
+            },
+            {
+                "position": "六四",
+                "line-statement": "损其疾，使遄有喜，无咎。",
+                "line-image": "损其疾，亦可喜也。",
+                "fortune": "小灾之后，转忧为喜。",
+                "wealth": "减少货物，信之有利。",
+                "household": "阴气过盛，祈祷可安；婚姻可喜。",
+                "health": "立即就医，否则堪虑。"
+            },
+            {
+                "position": "六五",
+                "line-statement": "或益之十朋之龟，弗克违。元吉。",
+                "line-image": "六五元吉，自上佑也。",
+                "fortune": "运势大好，意外之助。",
+                "wealth": "利润自来，不必推辞。",
+                "household": "家业兴隆；天作之合。",
+                "health": "病愈得财。"
+            },
+            {
+                "position": "上九",
+                "line-statement": "弗损，益之，无咎。贞吉。利有攸往，得臣无家。",
+                "line-image": "弗损益之，大得志也。",
+                "fortune": "一帆风顺，所图可成。",
+                "wealth": "物价平平，获利不少。",
+                "household": "不必改造。",
+                "health": "出外求医。"
+            }
+        ]
+    },
+    "42": {
+        "name": "益",
+        "hexagram-statement": "利有攸往，利涉大川。",
+        "hexagram-image": "风雷，益。君子以见善则迁，有过则改。",
+        "fortune": "得意之时，改旧换新。",
+        "wealth": "贸易要快，才有利益。",
+        "household": "小心风雷；婚姻好合。",
+        "health": "肝火太盛。",
+        "lines": [
+            {
+                "position": "初九",
+                "line-statement": "利用为大作，元吉，无咎。",
+                "line-image": "元吉无咎，下不厚事也。",
+                "fortune": "大事可为，无不如意。",
+                "wealth": "有人有谋，大利在前。",
+                "household": "新宅宽大；婚姻大吉。",
+                "health": "健康无虞。"
+            },
+            {
+                "position": "六二",
+                "line-statement": "或益之十朋之龟，弗克违，永贞吉。王用享于帝，吉。",
+                "line-image": "或益之，自外来也。",
+                "fortune": "意外得财，又能守住。",
+                "wealth": "如有神助，必得厚利。",
+                "household": "安居之家；百年好合。",
+                "health": "祈祷可愈。"
+            },
+            {
+                "position": "六三",
+                "line-statement": "益之用凶事，无咎。有孚中行，告公用圭。",
+                "line-image": "益用凶事，固有之也。",
+                "fortune": "先苦后甘，讲信修睦。",
+                "wealth": "欲求富贵，必须冒险。",
+                "household": "逢凶化吉；苦中成婚。",
+                "health": "有惊无险。"
+            },
+            {
+                "position": "六四",
+                "line-statement": "中行，告公从。利用为依迁国。",
+                "line-image": "告公从，以益志也。",
+                "fortune": "眼前有难，暂避为宜。",
+                "wealth": "改迁他处，另开店面。",
+                "household": "最好迁移；另找媒妁。",
+                "health": "外地就医。"
+            },
+            {
+                "position": "九五",
+                "line-statement": "有孚惠心，勿问元吉。有孚惠我德。",
+                "line-image": "有孚惠心，勿问之矣。惠我德，大得志也。",
+                "fortune": "存心仁厚，实至名归。",
+                "wealth": "兼顾道义，利益长久。",
+                "household": "善人之居；非亲即友。",
+                "health": "保养得宜。"
+            },
+            {
+                "position": "上九",
+                "line-statement": "莫益之，或击之，立心勿恒，凶。",
+                "line-image": "莫益之，偏辞也。或击之，自外来也。",
+                "fortune": "贪求名位，意外之祸。",
+                "wealth": "专求已利，必生争端。",
+                "household": "不可久居；不易偕老。",
+                "health": "无恒之凶。"
+            }
+        ]
+    },
+    "43": {
+        "name": "夬",
+        "hexagram-statement": "扬于王庭。孚号有厉。告自邑，不利即戎，利有攸往。",
+        "hexagram-image": "泽上于天，夬。君子以施禄及下，居德则忌。",
+        "fortune": "气运过盛，散财为吉。",
+        "wealth": "利己利人，财散人聚。",
+        "household": "须防水患；婚姻不成。",
+        "health": "调养气息。",
+        "lines": [
+            {
+                "position": "初九",
+                "line-statement": "壮于前趾，往不胜为咎。",
+                "line-image": "不胜而往，咎也。",
+                "fortune": "躁进取败，动辄得咎。",
+                "wealth": "任意经营，伤财害己。",
+                "household": "地势太低；门户不对。",
+                "health": "小心足疾。"
+            },
+            {
+                "position": "九二",
+                "line-statement": "惕号，莫夜有戎，勿恤。",
+                "line-image": "有戎勿恤，得中道也。",
+                "fortune": "凡事谨慎，可以无虑。",
+                "wealth": "货物保险，才可无忧。",
+                "household": "宜防火灾；婚姻吉祥。",
+                "health": "阴虚火盛，调养可治。"
+            },
+            {
+                "position": "九三",
+                "line-statement": "壮于頄，有凶。君子夬夬独行，遇雨若濡，有愠，无咎。",
+                "line-image": "君子夬夬，终无咎也。",
+                "fortune": "任意独行，受人疑忌。",
+                "wealth": "独自经营，较费时日。",
+                "household": "早些整修；暂时不成。",
+                "health": "湿气上升，治之可愈。"
+            },
+            {
+                "position": "九四",
+                "line-statement": "臀无肤，其行次且。牵羊悔亡，闻言不信。",
+                "line-image": "其行次且，位不当也；闻言不信，聪不明也。",
+                "fortune": "心思不定，所谋难成。",
+                "wealth": "错过时机，无利可图。",
+                "household": "四周狭隘；久之可成。",
+                "health": "皮肤有病，须防失聪。"
+            },
+            {
+                "position": "九五",
+                "line-statement": "苋陆夬夬，中行无咎。",
+                "line-image": "中行无咎，中未光也。",
+                "fortune": "亲近君子，万事皆吉。",
+                "wealth": "尽速出手，不然有悔。",
+                "household": "整理干净；婚姻合宜。",
+                "health": "调节气旺。"
+            },
+            {
+                "position": "上六",
+                "line-statement": "无号，终有凶。",
+                "line-image": "无号之凶，终不可长也。",
+                "fortune": "声名大损，警惕免祸。",
+                "wealth": "再立新约，否则无利。",
+                "household": "寂静不安；媒妁未成。",
+                "health": "无声可呼，已至险境。"
+            }
+        ]
+    },
+    "44": {
+        "name": "姤",
+        "hexagram-statement": "女壮，勿用取女。",
+        "hexagram-image": "天下有风，姤。后以施命诰四方。",
+        "fortune": "正当好运，名扬四海。",
+        "wealth": "到了远方，自可获利。",
+        "household": "小心狂风；婚姻得正。",
+        "health": "小心中风。",
+        "lines": [
+            {
+                "position": "初六",
+                "line-statement": "系于金柅，贞吉。有攸往，见凶。羸豕孚蹢躅。",
+                "line-image": "系于金柅，柔道牵也。",
+                "fortune": "守成尚可，不宜妄动。",
+                "wealth": "适宜开店，不利行商。",
+                "household": "维护家声；男外女内。",
+                "health": "虚弱静养。"
+            },
+            {
+                "position": "九二",
+                "line-statement": "包有鱼，无咎，不利宾。",
+                "line-image": "包有鱼，义不及宾也。",
+                "fortune": "远避小人，自然有利。",
+                "wealth": "货物充足，利在手中。",
+                "household": "女子主持；婚姻可成。",
+                "health": "池鱼之殃。"
+            },
+            {
+                "position": "九三",
+                "line-statement": "臀无肤，其行次且。厉，无大咎。",
+                "line-image": "其行次且，行未牵也。",
+                "fortune": "因疑生危，稍安毋躁。",
+                "wealth": "犹豫不决，怎能获利。",
+                "household": "修整家宅；迟缓可成。",
+                "health": "坐立不安，求医诊治。"
+            },
+            {
+                "position": "九四",
+                "line-statement": "包无鱼，起凶。",
+                "line-image": "无鱼之凶，远民也。",
+                "fortune": "未得正运，开拓心胸。",
+                "wealth": "袋中无粮，无利可图。",
+                "household": "僻处防灾；可能无后。",
+                "health": "虚火难治，极为凶险。"
+            },
+            {
+                "position": "九五",
+                "line-statement": "以杞包瓜，含章，有陨自天。",
+                "line-image": "九五含章，中正也；有陨自天，志不舍命也。",
+                "fortune": "心胸开阔，功名自显。",
+                "wealth": "木类产品，应有大利。",
+                "household": "中正之居；婚姻有吉。",
+                "health": "热中带寒，速求良医。"
+            },
+            {
+                "position": "上九",
+                "line-statement": "姤其角，吝，无咎。",
+                "line-image": "姤其角，上穷吝也。",
+                "fortune": "功名大显，运已近穷。",
+                "wealth": "仔细计较，获利甚丰。",
+                "household": "谨防屋角；老少夫妻。",
+                "health": "头部有疾，就医可治。"
+            }
+        ]
+    },
+    "45": {
+        "name": "萃",
+        "hexagram-statement": "亨，王假有庙。利见大人，亨，利贞。用大牲吉。利有攸往。",
+        "hexagram-image": "泽上于地，萃。君子以除戎器，戒不虞。",
+        "fortune": "安不忘危，自可无忧。",
+        "wealth": "财聚之象，有聚有散。",
+        "household": "防水入屋；洁身自爱。",
+        "health": "胸腹水涨，早些调理。",
+        "lines": [
+            {
+                "position": "初六",
+                "line-statement": "有孚不终，乃乱乃萃。若号，一握为笑。勿恤，往无咎。",
+                "line-image": "乃乱乃萃，其志乱也。",
+                "fortune": "一顺一逆，得人援手。",
+                "wealth": "聚散不定，可以免咎。",
+                "household": "不可久居；始乱终弃。",
+                "health": "心神混乱，求医可治。"
+            },
+            {
+                "position": "六二",
+                "line-statement": "引吉，无咎。孚乃利用禴。",
+                "line-image": "引吉无咎，中未变也。",
+                "fortune": "中正之运，得人援引。",
+                "wealth": "合作有利，虔心酬神。",
+                "household": "祖上积德；婚姻可订。",
+                "health": "勤练气功。"
+            },
+            {
+                "position": "六三",
+                "line-statement": "萃如，嗟如，无攸利。往无咎，小吝。",
+                "line-image": "往无咎，上巽也。",
+                "fortune": "运途平凡，须防小人。",
+                "wealth": "转运他处，可以无咎。",
+                "household": "迁居为宜；怨偶之叹。",
+                "health": "胸部不适，注意排泄。"
+            },
+            {
+                "position": "九四",
+                "line-statement": "大吉，无咎。",
+                "line-image": "大吉无咎，位不当也。",
+                "fortune": "虽然大顺，德不称位。",
+                "wealth": "大利当前，收敛为善。",
+                "household": "兴旺平安；门第有差。",
+                "health": "外强中干。"
+            },
+            {
+                "position": "九五",
+                "line-statement": "萃有位，无咎。匪孚，元永贞，悔亡。",
+                "line-image": "萃有位，志未光也。",
+                "fortune": "有位有权，更应修德。",
+                "wealth": "虽有利润，须守其正。",
+                "household": "聚族而居；可称贵婿。",
+                "health": "心神不宁，最好静养。"
+            },
+            {
+                "position": "上六",
+                "line-statement": "赍咨涕洟，无咎。",
+                "line-image": "赍咨涕洟，未安上也。",
+                "fortune": "年老运退，待人援手。",
+                "wealth": "无利可图，幸有救援。",
+                "household": "家室不安；生离死别。",
+                "health": "悲恸致病，放宽心思。"
+            }
+        ]
+    },
+    "46": {
+        "name": "升",
+        "hexagram-statement": "元亨。用见大人，勿恤，南征吉。",
+        "hexagram-image": "地中生木，升。君子以顺德，积小以高大。",
+        "fortune": "大地春回，日益高升。",
+        "wealth": "储蓄积财，可成富人。",
+        "household": "改造大厦；以妾作嫡。",
+        "health": "肝火渐旺，早些调养。",
+        "lines": [
+            {
+                "position": "初六",
+                "line-statement": "允升，大吉。",
+                "line-image": "允升大吉，上合志也。",
+                "fortune": "名利双收，所求皆遂。",
+                "wealth": "货价涨升，大可获利。",
+                "household": "乔迁之喜；两姓好合。",
+                "health": "有病即治，不可拖延。"
+            },
+            {
+                "position": "九二",
+                "line-statement": "孚乃利用禴，无咎。",
+                "line-image": "九二之孚，有喜也。",
+                "fortune": "正当好运，喜事临门。",
+                "wealth": "诚信经营，可保获利。",
+                "household": "必有喜事；阴阳合德。",
+                "health": "最好祈神。"
+            },
+            {
+                "position": "九三",
+                "line-statement": "升虚邑。",
+                "line-image": "升虚邑，无所疑也。",
+                "fortune": "越来越好，不必担心。",
+                "wealth": "货物集散，财利可期。",
+                "household": "先虚后实；空房独守。",
+                "health": "虚弱之症。"
+            },
+            {
+                "position": "六四",
+                "line-statement": "王用亨于岐山，吉，无咎。",
+                "line-image": "王用亨于岐山，顺事也。",
+                "fortune": "升迁在即，感谢神明。",
+                "wealth": "货物充裕，财神相助。",
+                "household": "祭告宅神。",
+                "health": "虔诚祷告。"
+            },
+            {
+                "position": "六五",
+                "line-statement": "贞吉，升阶。",
+                "line-image": "贞吉升阶，大得志也。",
+                "fortune": "大愿可成，功名皆吉。",
+                "wealth": "经营得中，利益不断。",
+                "household": "步步高升；攀结高亲。",
+                "health": "病情升高。"
+            },
+            {
+                "position": "上六",
+                "line-statement": "冥升，利于不息之贞。",
+                "line-image": "冥升在上，消不富也。",
+                "fortune": "好运已过，预备退路。",
+                "wealth": "经营困难，人财两失。",
+                "household": "难免中落；难以偕老。",
+                "health": "可能归天。"
+            }
+        ]
+    },
+    "47": {
+        "name": "困",
+        "hexagram-statement": "亨，贞，大人吉，无咎。有言不信。",
+        "hexagram-image": "泽无水，困。君子以致命遂志。",
+        "fortune": "身名皆困，不如安命。",
+        "wealth": "财乏势危，不如归去。",
+        "household": "安全第一；女寡之象。",
+        "health": "肾水已亏，险在眼前。",
+        "lines": [
+            {
+                "position": "初六",
+                "line-statement": "臀困于株木，入于幽谷，三岁不觌。",
+                "line-image": "入于幽谷，幽不明也。",
+                "fortune": "渐入逆境，三年才转。",
+                "wealth": "材木生意，运送不易。",
+                "household": "来往人少；男家卑微。",
+                "health": "大凶之兆。"
+            },
+            {
+                "position": "九二",
+                "line-statement": "困于酒食，朱绂方来，利用享祀。征凶，无咎。",
+                "line-image": "困于酒食，中有庆也。",
+                "fortune": "有名有利，反为利用。",
+                "wealth": "由商起家，往前则凶。",
+                "household": "富贵祭拜；婚姻即成。",
+                "health": "饮食无度，收心祷告。"
+            },
+            {
+                "position": "六三",
+                "line-statement": "困于石，据于蒺藜。入于其宫，不见其妻，凶。",
+                "line-image": "据于蒺藜，乘刚也；入于其宫，不见其妻，不祥也。",
+                "fortune": "进退不得，身将不保。",
+                "wealth": "财去命弱，下场堪虑。",
+                "household": "悼亡之屋。",
+                "health": "无可救药。"
+            },
+            {
+                "position": "九四",
+                "line-statement": "来徐徐，困于金车，吝，有终。",
+                "line-image": "来徐徐，志在下也。虽不当位，有与也。",
+                "fortune": "地位不当，受人所鄙。",
+                "wealth": "货物失去，急救可保。",
+                "household": "慢些入住；事缓可成。",
+                "health": "长期劳累，恐得归天。"
+            },
+            {
+                "position": "九五",
+                "line-statement": "劓刖，困于赤绂。乃徐，有说，利用祭祀。",
+                "line-image": "劓刖，志未得也。乃徐有说，以中直也。利用祭祀，受福也。",
+                "fortune": "过刚必折，小心免祸。",
+                "wealth": "货物清理，慢慢售出。",
+                "household": "鼻足之患；先疑后成。",
+                "health": "头脚之病，调养祷告。"
+            },
+            {
+                "position": "上六",
+                "line-statement": "困于葛藟，于臲卼，曰动悔。有悔，征吉。",
+                "line-image": "困于葛藟，未当也。动悔有悔，吉行也。",
+                "fortune": "厄运将终，收心努力。",
+                "wealth": "久货可出，方可获利。",
+                "household": "修整旧宅；厘清瓜葛。",
+                "health": "心神不安，迁地静养。"
+            }
+        ]
+    },
+    "48": {
+        "name": "井",
+        "hexagram-statement": "改邑不改井，无丧无得。往来井井。汔至亦未繘井，羸其瓶，凶。",
+        "hexagram-image": "木上有水，井。君子以劳民劝相。",
+        "fortune": "木水相生，功名有望。",
+        "wealth": "利大于本，自然可喜。",
+        "household": "修屋防水；阴阳得正。",
+        "health": "肾水过胀，立即调治。",
+        "lines": [
+            {
+                "position": "初六",
+                "line-statement": "井泥不食，旧井无禽。",
+                "line-image": "井泥不食，下也。旧井无禽，时舍也。",
+                "fortune": "时过运衰，年老无用。",
+                "wealth": "货物陈旧，难以售出。",
+                "household": "荒芜难居；婚姻不成。",
+                "health": "旧症不治。"
+            },
+            {
+                "position": "九二",
+                "line-statement": "井谷射鲋，瓮敝漏。",
+                "line-image": "井谷射鲋，无与也。",
+                "fortune": "得小失大，徒有虚名。",
+                "wealth": "贪财失利，得不偿失。",
+                "household": "水不可饮；婚姻不佳。",
+                "health": "下漏之症，求医难治。"
+            },
+            {
+                "position": "九三",
+                "line-statement": "井渫不食，为我心恻。可用汲，王明，并受其福。",
+                "line-image": "井渫不食，行恻也。求王明，受福也。",
+                "fortune": "有才无命，须待两年。",
+                "wealth": "贩运不当，无利可图。",
+                "household": "洗井可饮；二年可成。",
+                "health": "心神不安，井泉可愈。"
+            },
+            {
+                "position": "六四",
+                "line-statement": "井甃，无咎。",
+                "line-image": "井甃无咎，修井也。",
+                "fortune": "修身立名，可望上达。",
+                "wealth": "整理旧业，应有利润。",
+                "household": "修整为宜；尚须待时。",
+                "health": "运动健身。"
+            },
+            {
+                "position": "九五",
+                "line-statement": "井冽寒泉，食。",
+                "line-image": "寒泉之食，中正也。",
+                "fortune": "品行中正，可望进用。",
+                "wealth": "财源长远，可以获利。",
+                "household": "谦让有礼；同甘共苦。",
+                "health": "外寒内热，寒剂可解。"
+            },
+            {
+                "position": "上六",
+                "line-statement": "井收勿幕，有孚元吉。",
+                "line-image": "元吉在上，大成也。",
+                "fortune": "功德在世，大受推崇。",
+                "wealth": "利益汇集，可大可久。",
+                "household": "积善旺家；两姓好合。",
+                "health": "即日可愈。"
+            }
+        ]
+    },
+    "49": {
+        "name": "革",
+        "hexagram-statement": "己日乃孚。元亨利贞。悔亡。",
+        "hexagram-image": "泽中有火，革。君子以治历明时。",
+        "fortune": "改变之时，顺时而动。",
+        "wealth": "消耗过多，迁地贸易。",
+        "household": "小心防火；改娶之象。",
+        "health": "肾水干枯，肝火上升。",
+        "lines": [
+            {
+                "position": "初九",
+                "line-statement": "巩用黄牛之革。",
+                "line-image": "巩用黄牛，不可以有为也。",
+                "fortune": "最好固守，再等几年。",
+                "wealth": "先立基础，勿图更张。",
+                "household": "新造之屋；待婚三年。",
+                "health": "中腹胀硬，消积健脾。"
+            },
+            {
+                "position": "六二",
+                "line-statement": "己日乃革之。征吉，无咎。",
+                "line-image": "己日革之，行有嘉也。",
+                "fortune": "配合吉日，建立功名。",
+                "wealth": "择吉开张，生意畅旺。",
+                "household": "择日修宅；可称佳偶。",
+                "health": "即将痊愈。"
+            },
+            {
+                "position": "九三",
+                "line-statement": "征凶贞厉。革言三就，有孚。",
+                "line-image": "革言三就，又何之矣？",
+                "fortune": "再三考虑，可免后患。",
+                "wealth": "信用良好，才可获利。",
+                "household": "三迁为宜；三人为媒。",
+                "health": "三日可愈。"
+            },
+            {
+                "position": "九四",
+                "line-statement": "悔亡，有孚，改命，吉。",
+                "line-image": "改命之吉，信志也。",
+                "fortune": "转换跑道，好运自来。",
+                "wealth": "重兴旧业，可以得利。",
+                "household": "整建有利；重婚有利。",
+                "health": "改求良医。"
+            },
+            {
+                "position": "九五",
+                "line-statement": "大人虎变，未占有孚。",
+                "line-image": "大人虎变，其文炳也。",
+                "fortune": "大运来到，得意非凡。",
+                "wealth": "订好价钱，自可获利。",
+                "household": "不利迁动；须防不贞。",
+                "health": "肝火浮动，不药可愈。"
+            },
+            {
+                "position": "上六",
+                "line-statement": "君子豹变，小人革面。征凶，居贞吉。",
+                "line-image": "君子豹变，其文蔚也。小人革面，顺以从君也。",
+                "fortune": "守成为宜，功成身退。",
+                "wealth": "名利兼收，知足常乐。",
+                "household": "居之得安；多求必应。",
+                "health": "静养修心。"
+            }
+        ]
+    },
+    "50": {
+        "name": "鼎",
+        "hexagram-statement": "元吉，亨。",
+        "hexagram-image": "木上有火，鼎。君子以正位凝命。",
+        "fortune": "功名日进，贵不可言。",
+        "wealth": "自然得利，不劳而获。",
+        "household": "小心火灾；正配内助。",
+        "health": "肝火上冲，顺气以治。",
+        "lines": [
+            {
+                "position": "初六",
+                "line-statement": "鼎颠趾，利出否。得妾以其子，无咎。",
+                "line-image": "鼎颠趾，未悖也。利出否，以从贵也。",
+                "fortune": "因祸得福，荣封之喜。",
+                "wealth": "小损大利，以商为家。",
+                "household": "修整有吉；妾生贵子。",
+                "health": "使腹下泻，即可痊愈。"
+            },
+            {
+                "position": "九二",
+                "line-statement": "鼎有实，我仇有疾，不我能即，吉。",
+                "line-image": "鼎有实，慎所之也。我仇有疾，终无尤也。",
+                "fortune": "功名正盛，小心中伤。",
+                "wealth": "袋中有财，须防盗窃。",
+                "household": "富家防窃；不宜娶女。",
+                "health": "实热之症。"
+            },
+            {
+                "position": "九三",
+                "line-statement": "鼎耳革，其行塞，雉膏不食。方雨，亏悔，终吉。",
+                "line-image": "鼎耳革，失其义也。",
+                "fortune": "妄意改变，难免有悔。",
+                "wealth": "目前滞销，须待三年。",
+                "household": "须防突变；可能悔婚。",
+                "health": "小心失聪。"
+            },
+            {
+                "position": "九四",
+                "line-statement": "鼎折足，覆公餗，其形渥，凶。",
+                "line-image": "覆公餗，信如何也。",
+                "fortune": "小损大刑，千万小心。",
+                "wealth": "有去无回，小心性命。",
+                "household": "栋折之患；男女足疾。",
+                "health": "足上生疮，难保完整。"
+            },
+            {
+                "position": "六五",
+                "line-statement": "鼎黄耳金铉，利贞。",
+                "line-image": "鼎黄耳，中以为实也。",
+                "fortune": "守住大贵，自然吉祥。",
+                "wealth": "信息通达，可获大利。",
+                "household": "富贵之家；联姻贵族。",
+                "health": "保护胸耳。"
+            },
+            {
+                "position": "上九",
+                "line-statement": "鼎玉铉，大吉，无不利。",
+                "line-image": "玉铉在上，刚柔节也。",
+                "fortune": "和善待人，无往不利。",
+                "wealth": "美玉待沽，自然有利。",
+                "household": "地位甚高；金玉之盟。",
+                "health": "耳痛之症。"
+            }
+        ]
+    },
+    "51": {
+        "name": "震",
+        "hexagram-statement": "亨。震来虩虩，笑言哑哑。震惊百里，不丧匕鬯。",
+        "hexagram-image": "洊雷，震。君子以恐惧修省。",
+        "fortune": "运势正强，谨慎免咎。",
+        "wealth": "所积财物，皆得售出。",
+        "household": "保护宅基，祭祷为宜；佳偶。",
+        "health": "肝火太盛，不宜劳累。",
+        "lines": [
+            {
+                "position": "初九",
+                "line-statement": "震来虩虩，后笑言哑哑，吉。",
+                "line-image": "震来虩虩，恐致福也。笑言哑哑，后有则也。",
+                "fortune": "好运新来，先苦后乐。",
+                "wealth": "用心经营，得利可乐。",
+                "household": "谨慎为宜；先忧后喜。",
+                "health": "先危后安。"
+            },
+            {
+                "position": "六二",
+                "line-statement": "震来历，亿丧贝。跻于九陵，勿逐，七日得。",
+                "line-image": "震来历，乘刚也。",
+                "fortune": "患得患失，不必过虑。",
+                "wealth": "有得有失，危机意识。",
+                "household": "注意防盗；夫妻不睦。",
+                "health": "病势可忧，七日可愈。"
+            },
+            {
+                "position": "六三",
+                "line-statement": "震苏苏，震行无眚。",
+                "line-image": "震苏苏，位不当也。",
+                "fortune": "加倍谨慎，可以免咎。",
+                "wealth": "销路不佳，另行设法。",
+                "household": "小心地震；门户不当。",
+                "health": "由危而安。"
+            },
+            {
+                "position": "九四",
+                "line-statement": "震遂泥。",
+                "line-image": "震遂泥，未光也。",
+                "fortune": "欲振乏力，退而自保。",
+                "wealth": "挥金如土，难有积蓄。",
+                "household": "阳气阻塞；辛苦成家。",
+                "health": "腹部积滞，宜泄除之。"
+            },
+            {
+                "position": "六五",
+                "line-statement": "震往来厉，亿无丧，有事。",
+                "line-image": "震往来厉，危行也。其事在中，大无丧也。",
+                "fortune": "患难已过，可成大事。",
+                "wealth": "小损大利，不必多忧。",
+                "household": "祭祷防祟。",
+                "health": "修身养性。"
+            },
+            {
+                "position": "上六",
+                "line-statement": "震索索，视矍矍，征凶。震不于其躬，于其邻，无咎。婚媾有言。",
+                "line-image": "震索索，未得中也。虽凶无咎，畏邻戒也。",
+                "fortune": "位高必危，静守为宜。",
+                "wealth": "须防过贪，谨守小成。",
+                "household": "邻居有事；近时媒来。",
+                "health": "安心养目。"
+            }
+        ]
+    },
+    "52": {
+        "name": "艮",
+        "hexagram-statement": "艮其背，不获其身。行其庭，不见其人。无咎。",
+        "hexagram-image": "兼山，艮。君子以思不出其位。",
+        "fortune": "运势平平，不宜妄进。",
+        "wealth": "守好本业，不可贪财。",
+        "household": "不宜改造；命由前定。",
+        "health": "带病延年。",
+        "lines": [
+            {
+                "position": "初六",
+                "line-statement": "艮其趾，无咎。利永贞。",
+                "line-image": "艮其趾，未失正也。",
+                "fortune": "初交好运，退守无咎。",
+                "wealth": "知足常乐，多行善事。",
+                "household": "可以长住；百年好合。",
+                "health": "足疾就医。"
+            },
+            {
+                "position": "六二",
+                "line-statement": "艮其腓，不拯其随，其心不快。",
+                "line-image": "不拯其随，未退听也。",
+                "fortune": "运途受阻，缺少援手。",
+                "wealth": "止而不售，难免心忧。",
+                "household": "不宜迁居；避开此婚。",
+                "health": "药石难治。"
+            },
+            {
+                "position": "九三",
+                "line-statement": "艮其限，列其夤，厉熏心。",
+                "line-image": "艮其限，危熏心也。",
+                "fortune": "顺时可成，不可勉强。",
+                "wealth": "闭关自守，难免穷困。",
+                "household": "往来为宜；不拘门户。",
+                "health": "血脉不通。"
+            },
+            {
+                "position": "六四",
+                "line-statement": "艮其身，无咎。",
+                "line-image": "艮其身，止诸躬也。",
+                "fortune": "无得无失，保身无咎。",
+                "wealth": "可以保本，另得良机。",
+                "household": "平安无事；婚姻平平。",
+                "health": "带病延年。"
+            },
+            {
+                "position": "六五",
+                "line-statement": "艮其辅，言有序，悔亡。",
+                "line-image": "艮其辅，以中正也。",
+                "fortune": "言谈中正，自然可取。",
+                "wealth": "保密为要，商机可成。",
+                "household": "位得中正；慎防巧言。",
+                "health": "口能发声，病即可治。"
+            },
+            {
+                "position": "上九",
+                "line-statement": "敦艮，吉。",
+                "line-image": "敦艮之吉，以厚终也。",
+                "fortune": "好上加好，自然吉祥。",
+                "wealth": "上手生意，获利自多。",
+                "household": "世代忠厚；婚姻吉祥。",
+                "health": "体质厚实。"
+            }
+        ]
+    },
+    "53": {
+        "name": "渐",
+        "hexagram-statement": "女归吉，利贞。",
+        "hexagram-image": "山上有木，渐。君子以居贤德善俗。",
+        "fortune": "时来运转，可以得意。",
+        "wealth": "逐渐得利，多行善事。",
+        "household": "君子居之；贤女可妻。",
+        "health": "安居调养。",
+        "lines": [
+            {
+                "position": "初六",
+                "line-statement": "鸿渐于干，小子厉。有言，无咎。",
+                "line-image": "小子之厉，义无咎也。",
+                "fortune": "初行好运，要有耐心。",
+                "wealth": "有约在先，宜防小人。",
+                "household": "尚无大碍；女长男少。",
+                "health": "大人没事，小孩就医。"
+            },
+            {
+                "position": "六二",
+                "line-statement": "鸿渐于磐，饮食衎衎，吉。",
+                "line-image": "饮食衎衎，不素饱也。",
+                "fortune": "嘉宾安乐，名利皆有。",
+                "wealth": "日益增加，稳若磐石。",
+                "household": "和乐相处；百年偕老。",
+                "health": "饮食过度之症。"
+            },
+            {
+                "position": "九三",
+                "line-statement": "鸿渐于陆，夫征不复，妇孕不育，凶。利御寇。",
+                "line-image": "夫征不复，离群丑也。妇孕不育，失其道也。利用御寇，顺相保也。",
+                "fortune": "运势不正，须防有祸。",
+                "wealth": "不易得利，防有盗贼。",
+                "household": "不利生产，须防离散。",
+                "health": "生产时恐难两全。"
+            },
+            {
+                "position": "六四",
+                "line-statement": "鸿渐于木，或得其桷，无咎。",
+                "line-image": "或得其桷，顺以巽也。",
+                "fortune": "随遇而安，可以免咎。",
+                "wealth": "利润甚微，保本即可。",
+                "household": "可能寡居。",
+                "health": "肝火过盛。"
+            },
+            {
+                "position": "九五",
+                "line-statement": "鸿渐于陵，妇三岁不孕，终莫之胜，吉。",
+                "line-image": "终莫之胜，吉，得所愿也。",
+                "fortune": "运势中正，三年必成。",
+                "wealth": "眼前平平，三年大发。",
+                "household": "可以安居；得子稍迟。",
+                "health": "三年可愈。"
+            },
+            {
+                "position": "上九",
+                "line-statement": "鸿渐于陆，其羽可用为仪，吉。",
+                "line-image": "其羽可用为仪吉，不可乱也。",
+                "fortune": "大运来到，可以用世。",
+                "wealth": "货美价高，自然获利。",
+                "household": "辉煌可观；婚姻吉祥。",
+                "health": "健康活泼。"
+            }
+        ]
+    },
+    "54": {
+        "name": "归妹",
+        "hexagram-statement": "征凶，无攸利。",
+        "hexagram-image": "泽上有雷，归妹。君子以永终知敝。",
+        "fortune": "进不以道，难以持久。",
+        "wealth": "货价尚可，结局未必。",
+        "household": "已婚不宜居母家；勿耽情欲。",
+        "health": "大限将至。",
+        "lines": [
+            {
+                "position": "初九",
+                "line-statement": "归妹以娣，跛能履，征吉。",
+                "line-image": "归妹以娣，以恒也。跛能履，吉相承也。",
+                "fortune": "因人成事，乏善可陈。",
+                "wealth": "奉命而行，幸可获利。",
+                "household": "偏屋亦吉。",
+                "health": "不良于行。"
+            },
+            {
+                "position": "九二",
+                "line-statement": "眇能视，利幽人之贞。",
+                "line-image": "利幽人之贞，未变常也。",
+                "fortune": "不必幻想，安心修养。",
+                "wealth": "独到之见，暗中得利。",
+                "household": "适合隐居；偏房为宜。",
+                "health": "保养眼睛。"
+            },
+            {
+                "position": "六三",
+                "line-statement": "归妹以须，反归以娣。",
+                "line-image": "归妹以须，未当也。",
+                "fortune": "受人抑制，忍耐一时。",
+                "wealth": "眼前无利，可图未来。",
+                "household": "不是正宅；不是正妻。",
+                "health": "待时可愈。"
+            },
+            {
+                "position": "九四",
+                "line-statement": "归妹愆期，迟归有时。",
+                "line-image": "愆期之志，有待而行也。",
+                "fortune": "行运有时，不宜躁进。",
+                "wealth": "待时而动，自可获利。",
+                "household": "暂勿迁居；须待时日。",
+                "health": "安心静养。"
+            },
+            {
+                "position": "六五",
+                "line-statement": "帝乙归妹，其君之袂不如其娣之袂良。月几望，吉。",
+                "line-image": "帝乙归妹，不如其娣之袂良也。其位在中，以贵行也。",
+                "fortune": "谦虚得福，连袂上进。",
+                "wealth": "后货较优，早售有利。",
+                "household": "喜事临门；二女同归。",
+                "health": "半月可愈。"
+            },
+            {
+                "position": "上六",
+                "line-statement": "女承筐无实，士刲羊无血，无攸利。",
+                "line-image": "上六无实，承虚筐也。",
+                "fortune": "诸事不顺，小心为宜。",
+                "wealth": "本虚货缺，如何得利。",
+                "household": "须防纷争；婚娶不正。",
+                "health": "虚劳失血，不治之象。"
+            }
+        ]
+    },
+    "55": {
+        "name": "丰",
+        "hexagram-statement": "亨。王假之，勿忧，宜日中。",
+        "hexagram-image": "雷电皆至，丰。君子以折狱致刑。",
+        "fortune": "气势正旺，谨慎小心。",
+        "wealth": "获利甚丰，须防诉讼。",
+        "household": "宜向东南；天作之合。",
+        "health": "肝火上升，静养为宜。",
+        "lines": [
+            {
+                "position": "初九",
+                "line-statement": "遇其配主，虽旬无咎；往有尚。",
+                "line-image": "虽旬无咎，过旬灾也。",
+                "fortune": "贵人相助，十年好运。",
+                "wealth": "货物正巧，十日有利。",
+                "household": "可以安居；婚姻宜速。",
+                "health": "良医十日可愈，久则不治。"
+            },
+            {
+                "position": "六二",
+                "line-statement": "丰其蔀，日中见斗。往得疑疾。有孚发若，吉。",
+                "line-image": "有孚发若，信以发志也。",
+                "fortune": "坚守正道，逢凶化吉。",
+                "wealth": "以诚待人，拨云见月。",
+                "household": "明亮为宜；始疑终谐。",
+                "health": "狭心之症，需要开导。"
+            },
+            {
+                "position": "九三",
+                "line-statement": "丰其沛，日中见沬。折其右肱，无咎。",
+                "line-image": "丰其沛，不可大事也。折其右肱，终不可用也。",
+                "fortune": "气运颠倒，须防灾难。",
+                "wealth": "涨跌难测，颇有损耗。",
+                "household": "只可暂居。",
+                "health": "右臂受伤。"
+            },
+            {
+                "position": "九四",
+                "line-statement": "丰其蔀，日中见斗。遇其夷主，吉。",
+                "line-image": "丰其蔀，位不当也。日中见斗，幽不明也。遇其夷主，吉行也。",
+                "fortune": "际遇不佳，由暗向明。",
+                "wealth": "走出暗昧，找到买主。",
+                "household": "成败在人；巧遇良缘。",
+                "health": "眼疾待良医。"
+            },
+            {
+                "position": "六五",
+                "line-statement": "来章，有庆誉，吉。",
+                "line-image": "六五之吉，有庆也。",
+                "fortune": "实至名归，自然吉祥。",
+                "wealth": "经商有成，利名并至。",
+                "household": "名门正户；天作之合。",
+                "health": "名医治之。"
+            },
+            {
+                "position": "上六",
+                "line-statement": "丰其屋，蔀其家，窥其户，阒其无人，三岁不觌，凶。",
+                "line-image": "丰其屋，天际翔也。窥其户，阒其无人，自藏也。",
+                "fortune": "有命无人，不堪设想。",
+                "wealth": "无人经营，一筹莫展。",
+                "household": "没落之家；婚姻不祥。",
+                "health": "大限将至。"
+            }
+        ]
+    },
+    "56": {
+        "name": "旅",
+        "hexagram-statement": "小亨。旅贞吉。",
+        "hexagram-image": "山上有火，旅。君子以明慎用刑而不留狱。",
+        "fortune": "谨慎防灾，升用在即。",
+        "wealth": "出外经营，不可积货。",
+        "household": "小心火灾；即日成亲。",
+        "health": "肝火过旺，性命交关。",
+        "lines": [
+            {
+                "position": "初六",
+                "line-statement": "旅琐琐，斯其所取灾。",
+                "line-image": "旅琐琐，志穷灾也。",
+                "fortune": "所得有限，修行为宜。",
+                "wealth": "本小利微，小心灾祸。",
+                "household": "谨慎免灾；小户联姻。",
+                "health": "病初即治。"
+            },
+            {
+                "position": "六二",
+                "line-statement": "旅即次，怀其资，得童仆，贞。",
+                "line-image": "得童仆贞，终无尤也。",
+                "fortune": "运势中正，名利皆得。",
+                "wealth": "生财有道，作客无忧。",
+                "household": "寄居亦福；富室赘婿。",
+                "health": "旅途有恙，受人照料。"
+            },
+            {
+                "position": "九三",
+                "line-statement": "旅焚其次，丧其童仆，贞厉。",
+                "line-image": "旅焚其次，亦以伤矣。以旅与下，其义丧也。",
+                "fortune": "运势颠倒，危难不少。",
+                "wealth": "不必求利，早些防祸。",
+                "household": "小心防火；难以偕老。",
+                "health": "孩子或童仆难保。"
+            },
+            {
+                "position": "九四",
+                "line-statement": "旅于处，得其资斧，我心不快。",
+                "line-image": "旅于处，未得位也。得其资斧，心未快也。",
+                "fortune": "一时有困，来年再说。",
+                "wealth": "获利有限，心中不平。",
+                "household": "地位不适；不是正室。",
+                "health": "忧郁不欢。"
+            },
+            {
+                "position": "六五",
+                "line-statement": "射雉，一矢亡，终以誉命。",
+                "line-image": "终以誉命，上逮也。",
+                "fortune": "晚运甚佳，值得恭喜。",
+                "wealth": "小失大得，有利有名。",
+                "household": "可称美善；佳偶天成。",
+                "health": "殉难受奖。"
+            },
+            {
+                "position": "上九",
+                "line-statement": "鸟焚其巢，旅人先笑后号啕。丧牛于易，凶。",
+                "line-image": "以旅在上，其义焚也。丧牛于易，终莫之闻也。",
+                "fortune": "有失无得，乐极而悲。",
+                "wealth": "小利大损，十分凶险。",
+                "household": "覆巢之险；先喜后悲。",
+                "health": "属牛者凶。"
+            }
+        ]
+    },
+    "57": {
+        "name": "巽",
+        "hexagram-statement": "小亨。利有攸往，利见大人。",
+        "hexagram-image": "随风，巽。君子以申命行事。",
+        "fortune": "运势顺利，诸事皆宜。",
+        "wealth": "随机应变，获利可期。",
+        "household": "可以安居；夫唱妇随。",
+        "health": "可能中风，须人扶行。",
+        "lines": [
+            {
+                "position": "初六",
+                "line-statement": "进退，利武人之贞。",
+                "line-image": "进退，志疑也。利武人之贞，志治也。",
+                "fortune": "谋事不成，考虑从军。",
+                "wealth": "犹豫不决，无利可图。",
+                "household": "朝西有利；联姻军人。",
+                "health": "积极强身。"
+            },
+            {
+                "position": "九二",
+                "line-statement": "巽在床下，用史巫纷若，吉，无咎。",
+                "line-image": "纷若之吉，得中也。",
+                "fortune": "神明保佑，运途顺利。",
+                "wealth": "买卖难决，最好占筮。",
+                "household": "虔诚祷告；卜之则吉。",
+                "health": "祭拜免咎。"
+            },
+            {
+                "position": "九三",
+                "line-statement": "频巽，吝。",
+                "line-image": "频巽之吝，志穷也。",
+                "fortune": "位卑志低，受人轻视。",
+                "wealth": "过于卑顺，如何争利。",
+                "household": "贫穷之家；门户低微。",
+                "health": "太过疲弱。"
+            },
+            {
+                "position": "六四",
+                "line-statement": "悔亡，田获三品。",
+                "line-image": "田获三品，有功也。",
+                "fortune": "走上正运，出而有功。",
+                "wealth": "皮革羽毛，皆可致富。",
+                "household": "装潢美观；婚礼华丽。",
+                "health": "可以痊愈。"
+            },
+            {
+                "position": "九五",
+                "line-statement": "贞吉，悔亡，无不利。无初有终。先庚三日，后庚三日，吉。",
+                "line-image": "九五之吉，位正中也。",
+                "fortune": "中正之位，无往不利。",
+                "wealth": "初有小悔，后得大利。",
+                "household": "坐北朝南；相配得宜。",
+                "health": "三日可愈。"
+            },
+            {
+                "position": "上九",
+                "line-statement": "巽在床下，丧其资斧，贞凶。",
+                "line-image": "巽在床下，上穷也。丧其资斧，正乎凶也。",
+                "fortune": "越高越危，有失无得。",
+                "wealth": "因循失利，损耗不小。",
+                "household": "有丧；惧内。",
+                "health": "或许告终。"
+            }
+        ]
+    },
+    "58": {
+        "name": "兑",
+        "hexagram-statement": "亨，利，贞。",
+        "hexagram-image": "丽泽兑。君子以朋友讲习。",
+        "fortune": "朋友支持，好好珍惜。",
+        "wealth": "有人扶助，获利不难。",
+        "household": "友朋同住；因友成亲。",
+        "health": "熟医可治。",
+        "lines": [
+            {
+                "position": "初九",
+                "line-statement": "和兑，吉。",
+                "line-image": "和兑之吉，行未疑也。",
+                "fortune": "以和为贵，诸事皆吉。",
+                "wealth": "秋实可收，自然有利。",
+                "household": "和乐融融；室家得宜。",
+                "health": "宽心无忧。"
+            },
+            {
+                "position": "九二",
+                "line-statement": "孚兑，吉，悔亡。",
+                "line-image": "孚兑之吉，信志也。",
+                "fortune": "上下同心，自然吉祥。",
+                "wealth": "以信为本，可长可远。",
+                "household": "与邻共富；阴阳相合。",
+                "health": "疑病得解。"
+            },
+            {
+                "position": "六三",
+                "line-statement": "来兑，凶。",
+                "line-image": "来兑之凶，位不当也。",
+                "fortune": "奔走营求，虽成亦辱。",
+                "wealth": "无信之商，未来堪忧。",
+                "household": "去伪存诚；先合后离。",
+                "health": "小心外祸。"
+            },
+            {
+                "position": "九四",
+                "line-statement": "商兑未宁，介疾有喜。",
+                "line-image": "九四之喜，有庆也。",
+                "fortune": "奋斗将成，斟酌行止。",
+                "wealth": "忧心之事，商量解决。",
+                "household": "多疾不安；再三媒说而成。",
+                "health": "心神不安，喜事舒怀。"
+            },
+            {
+                "position": "九五",
+                "line-statement": "孚于剥，有厉。",
+                "line-image": "孚于剥，位正当也。",
+                "fortune": "居安思危，常得其昌。",
+                "wealth": "虽有小损，信心仍在。",
+                "household": "诚信为上。",
+                "health": "皮肤有疾，速治可愈。"
+            },
+            {
+                "position": "上六",
+                "line-statement": "引兑。",
+                "line-image": "上六引兑，未光也。",
+                "fortune": "靠人扶持，平平之运。",
+                "wealth": "有人指引，稍有小利。",
+                "household": "内忧外患；似非正聘。",
+                "health": "化解内邪，才可保全。"
+            }
+        ]
+    },
+    "59": {
+        "name": "涣",
+        "hexagram-statement": "亨。王假有庙。利涉大川，利贞。",
+        "hexagram-image": "风行水上，涣。先王以享于帝，立庙。",
+        "fortune": "时来运转，水到渠成。",
+        "wealth": "神明保佑，财源流通。",
+        "household": "祈神得福；自成佳偶。",
+        "health": "病情严重，恐难回天。",
+        "lines": [
+            {
+                "position": "初六",
+                "line-statement": "用拯马壮，吉。",
+                "line-image": "初六之吉，顺也。",
+                "fortune": "险中得救，必有后福。",
+                "wealth": "同事相助，可以得利。",
+                "household": "新厦可居。",
+                "health": "急治为宜。"
+            },
+            {
+                "position": "九二",
+                "line-statement": "涣奔其机，悔亡。",
+                "line-image": "涣奔其机，得愿也。",
+                "fortune": "运势顺利，心想事成。",
+                "wealth": "货物贸易，如愿以偿。",
+                "household": "先散后聚；女长于男。",
+                "health": "愁眉不展，良医可治。"
+            },
+            {
+                "position": "六三",
+                "line-statement": "涣其躬，无悔。",
+                "line-image": "涣其躬，志在外也。",
+                "fortune": "勇于赴难，值得尊敬。",
+                "wealth": "重财轻命，自讨苦吃。",
+                "household": "出外免祸；守节之志。",
+                "health": "有惊无险。"
+            },
+            {
+                "position": "六四",
+                "line-statement": "涣其群，元吉。涣有丘，匪夷所思。",
+                "line-image": "涣其群，元吉，光大也。",
+                "fortune": "大运亨通，脱困成业。",
+                "wealth": "散财济危，自成天地。",
+                "household": "自有可观。",
+                "health": "凝聚元气，病体自愈。"
+            },
+            {
+                "position": "九五",
+                "line-statement": "涣汗，其大号涣，王居，无咎。",
+                "line-image": "王居无咎，正位也。",
+                "fortune": "中正之位，诸事皆吉。",
+                "wealth": "言行中庸，利润自来。",
+                "household": "富贵之家；必得贵婿。",
+                "health": "大汗可愈。"
+            },
+            {
+                "position": "上九",
+                "line-statement": "涣其血，去逖出，无咎。",
+                "line-image": "涣其血，远害也。",
+                "fortune": "运势通达，无须忧心。",
+                "wealth": "贸易顺利，财源自来。",
+                "household": "避免冲突；远嫁之象。",
+                "health": "气血郁积，疏通即治。"
+            }
+        ]
+    },
+    "60": {
+        "name": "节",
+        "hexagram-statement": "亨。苦节不可贞。",
+        "hexagram-image": "泽上有水，节。君子以制数度，议德行。",
+        "fortune": "品行端正，名利自成。",
+        "wealth": "正派经营，富裕可求。",
+        "household": "富有之家；婚姻吉祥。",
+        "health": "节制饮食。",
+        "lines": [
+            {
+                "position": "初九",
+                "line-statement": "不出户庭，无咎。",
+                "line-image": "不出户庭，知通塞也。",
+                "fortune": "闭门修行，平安是福。",
+                "wealth": "不利行商，可以开店。",
+                "household": "可以安居；夫妇得当。",
+                "health": "安居静养。"
+            },
+            {
+                "position": "九二",
+                "line-statement": "不出门庭，凶。",
+                "line-image": "不出门庭凶，失时极也。",
+                "fortune": "因循自误，坐失良机。",
+                "wealth": "错过时机，不赚反赔。",
+                "household": "屋内无人；旷怨难免。",
+                "health": "行走艰难。"
+            },
+            {
+                "position": "六三",
+                "line-statement": "不节若，则嗟若。无咎。",
+                "line-image": "不节之嗟，又谁咎也？",
+                "fortune": "得而后失，叹息无奈。",
+                "wealth": "不知守财，咎由自取。",
+                "household": "先富后贫；先喜后悲。",
+                "health": "饮食不节致病。"
+            },
+            {
+                "position": "六四",
+                "line-statement": "安节，亨。",
+                "line-image": "安节之亨，承上道也。",
+                "fortune": "平安是福，听命行事。",
+                "wealth": "安居外地，一切节俭。",
+                "household": "平安无事；夫妻平顺。",
+                "health": "病由口入。"
+            },
+            {
+                "position": "九五",
+                "line-statement": "甘节，吉，往有尚。",
+                "line-image": "甘节之吉，居位中也。",
+                "fortune": "苦尽甘来，功名必显。",
+                "wealth": "贩米外地，获利必丰。",
+                "household": "正直节俭；百年好合。",
+                "health": "节食可治。"
+            },
+            {
+                "position": "上六",
+                "line-statement": "苦节，贞凶。悔亡。",
+                "line-image": "苦节贞凶，其道穷也。",
+                "fortune": "不知变通，贫困一生。",
+                "wealth": "失去良机，忽叹无用。",
+                "household": "开明为宜；顽固难处。",
+                "health": "病势垂危。"
+            }
+        ]
+    },
+    "61": {
+        "name": "中孚",
+        "hexagram-statement": "豚鱼，吉。利涉大川，利贞。",
+        "hexagram-image": "泽上有风，中孚。君子以议狱缓死。",
+        "fortune": "风波难免，小心诉讼。",
+        "wealth": "谨慎行事，可免灾祸。",
+        "household": "诉讼之灾；婚姻致讼。",
+        "health": "有惊无险。",
+        "lines": [
+            {
+                "position": "初九",
+                "line-statement": "虞吉，有它不燕。",
+                "line-image": "初九虞吉，志未变也。",
+                "fortune": "用心专一，有志竟成。",
+                "wealth": "安于本业，久之必得。",
+                "household": "不必迁居；从一而终。",
+                "health": "谨防病变，变则危险。"
+            },
+            {
+                "position": "九二",
+                "line-statement": "鸣鹤在阴，其子和之。我有好爵，吾与尔靡之。",
+                "line-image": "其子和之，中心愿也。",
+                "fortune": "此唱彼和，正合我意。",
+                "wealth": "主客同心，交相获利。",
+                "household": "家贵子孝；夫唱妇随。",
+                "health": "传染之疾。"
+            },
+            {
+                "position": "六三",
+                "line-statement": "得敌，或鼓或罢，或泣或歌。",
+                "line-image": "或鼓或罢，位不当也。",
+                "fortune": "运势颠倒，荣辱随之。",
+                "wealth": "忽成忽败，缺乏主见。",
+                "household": "谨防离奇；反复未成。",
+                "health": "时好时坏，求神保佑。"
+            },
+            {
+                "position": "六四",
+                "line-statement": "月几望，马匹亡，无咎。",
+                "line-image": "马匹亡，绝类上也。",
+                "fortune": "持盈保泰，先公后私。",
+                "wealth": "谋事顺利，财源亦丰。",
+                "household": "阴气过盛；可能丧偶。",
+                "health": "可渐复元。"
+            },
+            {
+                "position": "九五",
+                "line-statement": "有孚挛如，无咎。",
+                "line-image": "有孚挛如，位正当也。",
+                "fortune": "运势中正，有求必应。",
+                "wealth": "同心协力，经营有成。",
+                "household": "和乐之家；百年好合。",
+                "health": "手足不便，带病延年。"
+            },
+            {
+                "position": "上九",
+                "line-statement": "翰音登于天，贞凶。",
+                "line-image": "翰音登于天，何可长也？",
+                "fortune": "虚而不实，令人担心。",
+                "wealth": "外强中干，未来可忧。",
+                "household": "家业难保；恐难偕老。",
+                "health": "病状甚苦。"
+            }
+        ]
+    },
+    "62": {
+        "name": "小过",
+        "hexagram-statement": "亨，利贞。可小事，不可大事。飞鸟遗之音。不宜上，宜下，大吉。",
+        "hexagram-image": "山上有雷，小过。君子以行过乎恭，丧过乎哀，用过乎俭。",
+        "fortune": "清高自处，反遭人忌。",
+        "wealth": "价格不合，无利可图。",
+        "household": "高处之家；老夫少妻。",
+        "health": "过寒或过热。",
+        "lines": [
+            {
+                "position": "初六",
+                "line-statement": "飞鸟以凶。",
+                "line-image": "飞鸟以凶，不可如何也。",
+                "fortune": "不安本分，结果堪虞。",
+                "wealth": "不自量力，难免失败。",
+                "household": "屋宜低小；门当户对。",
+                "health": "神魂难保。"
+            },
+            {
+                "position": "六二",
+                "line-statement": "过其祖，遇其妣。不及其君，遇其臣，无咎。",
+                "line-image": "不及其君，臣不可过也。",
+                "fortune": "平顺之运，得半已足。",
+                "wealth": "虽未满载，得半亦可。",
+                "household": "不安之象；恐非正配。",
+                "health": "药力未至，继续诊治。"
+            },
+            {
+                "position": "九三",
+                "line-statement": "弗过防之，从或戕之，凶。",
+                "line-image": "从或戕之，凶如何也？",
+                "fortune": "切勿躁进，自保免祸。",
+                "wealth": "外出经营，盗贼可怕。",
+                "household": "谨防凶祸；小心冤家。",
+                "health": "刀伤凶险。"
+            },
+            {
+                "position": "九四",
+                "line-statement": "无咎，弗过遇之，往厉必戒。勿用，永贞。",
+                "line-image": "弗过遇之，位不当也。往厉必戒，终不可长也。",
+                "fortune": "观察情势，不可妄动。",
+                "wealth": "适可而止，切勿过贪。",
+                "household": "安居为宜；勿急媒聘。",
+                "health": "静养心神。"
+            },
+            {
+                "position": "六五",
+                "line-statement": "密云不雨，自我西郊。公弋取彼在穴。",
+                "line-image": "密云不雨，已上也。",
+                "fortune": "平淡之时，难成大事。",
+                "wealth": "小利可得，不必多想。",
+                "household": "小康之家；恐非正娶。",
+                "health": "针灸可治。"
+            },
+            {
+                "position": "上六",
+                "line-statement": "弗遇过之，飞鸟离之，凶。是谓灾眚。",
+                "line-image": "弗遇过之，已亢也。",
+                "fortune": "不知退守，自取其祸。",
+                "wealth": "时机不对，无得有失。",
+                "household": "离散之象；小心奸计。",
+                "health": "凶险之病，速求良医。"
+            }
+        ]
+    },
+    "63": {
+        "name": "既济",
+        "hexagram-statement": "亨小，利贞。初吉，终乱。",
+        "hexagram-image": "水在火上，既济。君子以思患而豫防之。",
+        "fortune": "盛极必衰，谨防后患。",
+        "wealth": "及时出手，可得利润。",
+        "household": "大厦可居；百年好合。",
+        "health": "大病初愈，仍需自理。",
+        "lines": [
+            {
+                "position": "初九",
+                "line-statement": "曳其轮，濡其尾，无咎。",
+                "line-image": "曳其轮，义无咎也。",
+                "fortune": "奋勉有加，可以无咎。",
+                "wealth": "暂时稳住，将可脱困。",
+                "household": "可以安居；初聘为吉。",
+                "health": "初病可治。"
+            },
+            {
+                "position": "六二",
+                "line-statement": "妇丧其茀，勿逐，七日得。",
+                "line-image": "七日得，以中道也。",
+                "fortune": "不计小利，得成大功。",
+                "wealth": "失而复得，不必担心。",
+                "household": "七年可还；将可团聚。",
+                "health": "七日可愈。"
+            },
+            {
+                "position": "九三",
+                "line-statement": "高宗伐鬼方，三年克之。小人勿用。",
+                "line-image": "三年克之，惫也。",
+                "fortune": "努力工作，所谋必成。",
+                "wealth": "数年经营，才可获利。",
+                "household": "三年后居；三年可婚。",
+                "health": "一时无恙，只保三年。"
+            },
+            {
+                "position": "六四",
+                "line-statement": "繻有衣袽，终日戒。",
+                "line-image": "终日戒，有所疑也。",
+                "fortune": "处顺思困，谨慎为宜。",
+                "wealth": "经营漏洞，早些修补。",
+                "household": "修正屋宇；珍惜情谊。",
+                "health": "年老体弱。"
+            },
+            {
+                "position": "九五",
+                "line-statement": "东邻杀牛，不如西邻之禴祭，实受其福。",
+                "line-image": "东邻杀牛，不如西邻之时也。实受其福，吉大来也。",
+                "fortune": "持盈保泰，吉凶自取。",
+                "wealth": "奢不如俭，实获其利。",
+                "household": "向西吉宅；两邻订亲。",
+                "health": "最好祷告。"
+            },
+            {
+                "position": "上六",
+                "line-statement": "濡其首，厉。",
+                "line-image": "濡其首厉，何可久也。",
+                "fortune": "好运已过，小心危险。",
+                "wealth": "首次买卖，必难获利。",
+                "household": "不利长房；元配有灾。",
+                "health": "头部有疾，危险可知。"
+            }
+        ]
+    },
+    "64": {
+        "name": "未济",
+        "hexagram-statement": "亨。小狐汔济，濡其尾，无攸利。",
+        "hexagram-image": "火在水上，未济。君子以慎辨物居方。",
+        "fortune": "运势颠倒，务必谨慎。",
+        "wealth": "诸事不顺，步步为营。",
+        "household": "改变方向；门户不合。",
+        "health": "血脉不顺，用药谨慎。",
+        "lines": [
+            {
+                "position": "初六",
+                "line-statement": "濡其尾，吝。",
+                "line-image": "濡其尾，亦不知极也。",
+                "fortune": "鲁莽行事，无路可走。",
+                "wealth": "不记教训，谋财无方。",
+                "household": "门户方位不正；团聚不易。",
+                "health": "病在下身。"
+            },
+            {
+                "position": "九二",
+                "line-statement": "曳其轮，贞吉。",
+                "line-image": "九二贞吉，中以行正也。",
+                "fortune": "上下相得，无往不利。",
+                "wealth": "用心经营，满载而归。",
+                "household": "美善之家；必得贤妇。",
+                "health": "胸腹阻滞。"
+            },
+            {
+                "position": "六三",
+                "line-statement": "未济，征凶，利涉大川。",
+                "line-image": "未济征凶，位不当也。",
+                "fortune": "见机而作，妄动则凶。",
+                "wealth": "把握良机，船运有利。",
+                "household": "安居为宜；迎娶为吉。",
+                "health": "预防祸祟，渡川以解。"
+            },
+            {
+                "position": "九四",
+                "line-statement": "贞吉，悔亡，震用伐鬼方。三年有赏于大国。",
+                "line-image": "贞吉悔亡，志行也。",
+                "fortune": "志得意满，名利双全。",
+                "wealth": "远方经营，利润可观。",
+                "household": "安居乐业；二年成婚。",
+                "health": "可保三年。"
+            },
+            {
+                "position": "六五",
+                "line-statement": "贞吉，无悔，君子之光。有孚，吉。",
+                "line-image": "君子之光，其晖吉也。",
+                "fortune": "运势正旺，诸事皆吉。",
+                "wealth": "官方业务，获利稳定。",
+                "household": "大吉之家；婚姻必成。",
+                "health": "神清气爽。"
+            },
+            {
+                "position": "上九",
+                "line-statement": "有孚于饮酒，无咎。濡其首，有孚失是。",
+                "line-image": "饮酒濡首，亦不知节也。",
+                "fortune": "能知节俭，可保无虞。",
+                "wealth": "量入为出，永享其富。",
+                "household": "勤俭持家；相敬如宾。",
+                "health": "饮食失节，不可不慎。"
+            }
+        ]
+    }
+}

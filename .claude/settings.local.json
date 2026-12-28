@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(node:*)",
+      "WebSearch",
+      "WebFetch(domain:en.wikipedia.org)",
+      "Bash(findstr:*)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(powershell -Command \"Get-Content 'D:/Projects/IChing/iching.html' -Tail 50\")",
+      "Bash(powershell -Command \"\\(Get-Content 'D:/Projects/IChing/iching.html' | Measure-Object -Line\\).Lines\")",
+      "Bash(powershell -Command \"\\(Get-Content 'D:/Projects/IChing/iching.html' -TotalCount 1000\\) | Select-String '</style>'\")",
+      "Bash(powershell -Command \"$content = Get-Content 'D:/Projects/IChing/iching.html'; for \\($i = 0; $i -lt $content.Length; $i++\\) { if \\($content[$i] -match '</style>'\\) { $i+1; break } }\")",
+      "Bash(powershell -Command \"\\(Get-Content 'D:/Projects/IChing/iching.html' -TotalCount 800\\) | Select-Object -Last 10\")",
+      "Bash(python:*)"
+    ]
+  }
+}
